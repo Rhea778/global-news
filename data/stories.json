@@ -1,13 +1,13 @@
 [
   {
-    "id": "rss-1-7f3a66d555c5",
+    "id": "rss-1-6622dde81b54",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Argentina's bid to stop Falklands oil drilling rejected",
-    "titleEn": "Argentina's bid to stop Falklands oil drilling rejected",
-    "summaryZh": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-    "summaryEn": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+    "titleZh": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+    "titleEn": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+    "summaryZh": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+    "summaryEn": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,18 +17,39 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-2156ceea8d77",
+    "id": "rss-2-ed7d5a599c7f",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "titleEn": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "summaryZh": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+    "summaryEn": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-3-024667471f20",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "titleEn": "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "summaryZh": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-    "summaryEn": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+    "titleZh": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+    "titleEn": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+    "summaryZh": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+    "summaryEn": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,60 +59,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-8310d666859d",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-    "titleEn": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-    "summaryZh": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-    "summaryEn": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-4-83723fd30aef",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-    "titleEn": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-    "summaryZh": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-    "summaryEn": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-5-a7161e835424",
+    "id": "rss-4-b817c72d072e",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-    "titleEn": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-    "summaryZh": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-    "summaryEn": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+    "titleZh": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "titleEn": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "summaryZh": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+    "summaryEn": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -101,60 +80,60 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-6-68ea90b51339",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Why Spain's upcoming election matters to the world",
-    "titleEn": "Why Spain's upcoming election matters to the world",
-    "summaryZh": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-    "summaryEn": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
-    ]
-  },
-  {
-    "id": "rss-7-2d07dfd234fa",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Taiwan's local elections could have big impact on geopolitics across the region",
-    "titleEn": "Taiwan's local elections could have big impact on geopolitics across the region",
-    "summaryZh": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-    "summaryEn": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region"
-    ]
-  },
-  {
-    "id": "rss-8-3842ecb85184",
+    "id": "rss-5-8a4c94fa0a9e",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-    "titleEn": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-    "summaryZh": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-    "summaryEn": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+    "titleZh": "Kim Jong Un to visit China, says state media",
+    "titleEn": "Kim Jong Un to visit China, says state media",
+    "summaryZh": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+    "summaryEn": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-6-b02b0abd11a9",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Spain's conservative party wins, but will need far-right to govern",
+    "titleEn": "Spain's conservative party wins, but will need far-right to govern",
+    "summaryZh": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+    "summaryEn": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
+    ]
+  },
+  {
+    "id": "rss-7-4dee69aac8d7",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Communities say race for Congo's cobalt is poisoning their lives",
+    "titleEn": "Communities say race for Congo's cobalt is poisoning their lives",
+    "summaryZh": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and cla",
+    "summaryEn": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -164,18 +143,60 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+      "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives"
     ]
   },
   {
-    "id": "rss-9-99b4359d2ec6",
+    "id": "rss-8-8bf023356670",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+    "titleEn": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+    "summaryZh": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
+    "summaryEn": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america"
+    ]
+  },
+  {
+    "id": "rss-9-2ecc9aa2f571",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+    "titleEn": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+    "summaryZh": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences bet",
+    "summaryEn": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+    ]
+  },
+  {
+    "id": "rss-10-1632ae82580d",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Sudan's lost generation: War is stealing the childhood of millions",
-    "titleEn": "Sudan's lost generation: War is stealing the childhood of millions",
-    "summaryZh": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
-    "summaryEn": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+    "titleZh": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "titleEn": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "summaryZh": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+    "summaryEn": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -185,28 +206,7 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
-    ]
-  },
-  {
-    "id": "rss-10-7207ea497184",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-    "titleEn": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-    "summaryZh": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
-    "summaryEn": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france"
+      "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
     ]
   },
   {
@@ -315,7 +315,28 @@
     ]
   },
   {
-    "id": "rss-16-89a758bd0c0f",
+    "id": "rss-16-6a8f5f437645",
+    "category": "economy",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+    "titleEn": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+    "summaryZh": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
+    "summaryEn": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "经济财经"
+    ],
+    "sources": [
+      "CNBC Economy"
+    ],
+    "sourceUrls": [
+      "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+    ]
+  },
+  {
+    "id": "rss-17-89a758bd0c0f",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -336,7 +357,7 @@
     ]
   },
   {
-    "id": "rss-17-5d28a5ddaa27",
+    "id": "rss-18-5d28a5ddaa27",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -357,7 +378,7 @@
     ]
   },
   {
-    "id": "rss-18-981d7fc3754d",
+    "id": "rss-19-981d7fc3754d",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -378,7 +399,7 @@
     ]
   },
   {
-    "id": "rss-19-02d65ac20e4b",
+    "id": "rss-20-02d65ac20e4b",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -399,33 +420,96 @@
     ]
   },
   {
-    "id": "rss-20-eaea116a1d6c",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-    "titleEn": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-    "summaryZh": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
-    "summaryEn": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html"
-    ]
-  },
-  {
-    "id": "rss-21-7bceaa832e2d",
+    "id": "rss-21-d7763e4cdad0",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Iran reportedly used Starlink in military operations against U.S.",
-    "titleEn": "Iran reportedly used Starlink in military operations against U.S.",
+    "titleZh": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "titleEn": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "summaryZh": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+    "summaryEn": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+    ]
+  },
+  {
+    "id": "rss-22-cc89761acfdc",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "titleEn": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "summaryZh": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "summaryEn": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    ]
+  },
+  {
+    "id": "rss-23-bffeba8e8f5b",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "titleEn": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "summaryZh": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "summaryEn": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    ]
+  },
+  {
+    "id": "rss-24-609d3a62e00b",
+    "category": "economy",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Is the newsletter business slowing down?",
+    "titleEn": "Is the newsletter business slowing down?",
+    "summaryZh": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+    "summaryEn": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "经济财经"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+    ]
+  },
+  {
+    "id": "rss-25-e3e992f8d686",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+    "titleEn": "SpaceX denies that Starlink was used by Iranian military against U.S.",
     "summaryZh": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
     "summaryEn": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
@@ -437,91 +521,7 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
-    ]
-  },
-  {
-    "id": "rss-22-82207b12919d",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "titleEn": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "summaryZh": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "summaryEn": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-    ]
-  },
-  {
-    "id": "rss-23-5abb7c783700",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "titleEn": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "summaryZh": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "summaryEn": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-    ]
-  },
-  {
-    "id": "rss-24-1fb67f66e965",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "This new sports app is designed specifically for women’s sports",
-    "titleEn": "This new sports app is designed specifically for women’s sports",
-    "summaryZh": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-    "summaryEn": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
-    ]
-  },
-  {
-    "id": "rss-25-765ab0a36bed",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "titleEn": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "summaryZh": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "summaryEn": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
     ]
   },
   {
@@ -630,14 +630,14 @@
     ]
   },
   {
-    "id": "rss-31-44e178e2495b",
+    "id": "rss-31-5e9aea3a7ed3",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Australia’s Labor suffers landslide defeat in Victoria state election",
-    "titleEn": "Australia’s Labor suffers landslide defeat in Victoria state election",
-    "summaryZh": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
-    "summaryEn": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
+    "titleZh": "Israel to seek death penalty for Palestinian in first case under new law",
+    "titleEn": "Israel to seek death penalty for Palestinian in first case under new law",
+    "summaryZh": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+    "summaryEn": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,18 +647,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-cfe289bba5c6",
+    "id": "rss-32-01031565a335",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Police officer set on fire during Albania protests",
-    "titleEn": "Police officer set on fire during Albania protests",
-    "summaryZh": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
-    "summaryEn": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+    "titleZh": "ICE agent drags man out of shop, sprays people trying to intervene",
+    "titleEn": "ICE agent drags man out of shop, sprays people trying to intervene",
+    "summaryZh": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
+    "summaryEn": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,39 +668,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-33-86e1fc67f836",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Electric scooter interrupts Polish football match",
-    "titleEn": "Electric scooter interrupts Polish football match",
-    "summaryZh": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
-    "summaryEn": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-34-c06fc52607a2",
+    "id": "rss-33-43d0ee887263",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Men in Vienna rally against violence towards women",
-    "titleEn": "Men in Vienna rally against violence towards women",
-    "summaryZh": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.",
-    "summaryEn": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.",
+    "titleZh": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+    "titleEn": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+    "summaryZh": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.",
+    "summaryEn": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -710,28 +689,49 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-35-e598cdefd904",
-    "category": "tech",
+    "id": "rss-34-eb764128f6ef",
+    "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Can the US regain influence in the Sahel?",
-    "titleEn": "Can the US regain influence in the Sahel?",
-    "summaryZh": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
-    "summaryEn": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
+    "titleZh": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+    "titleEn": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+    "summaryZh": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+    "summaryEn": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "冲突与安全"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-35-654e6628b814",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+    "titleEn": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+    "summaryZh": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
+    "summaryEn": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss"
     ]
   }
 ]
