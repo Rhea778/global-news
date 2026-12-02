@@ -1,13 +1,55 @@
 [
   {
-    "id": "rss-1-9bb08a4a46d1",
+    "id": "rss-1-c62347ff0ec8",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Rubio warns Ukraine war risks spreading into other countries",
+    "titleEn": "Rubio warns Ukraine war risks spreading into other countries",
+    "summaryZh": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+    "summaryEn": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-2-64634a575d3f",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+    "titleEn": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+    "summaryZh": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+    "summaryEn": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-3-254856ba5663",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Los Angeles braces for 'life-threatening' storms and flash floods",
-    "titleEn": "Los Angeles braces for 'life-threatening' storms and flash floods",
-    "summaryZh": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-    "summaryEn": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+    "titleZh": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+    "titleEn": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+    "summaryZh": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+    "summaryEn": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,18 +59,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-280ddbd911ef",
+    "id": "rss-4-2f631b0c9171",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "titleEn": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "summaryZh": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-    "summaryEn": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+    "titleZh": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "titleEn": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "summaryZh": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+    "summaryEn": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,123 +80,81 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-2ab2a94cee4e",
+    "id": "rss-5-099c45188837",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "North Korea and China pledged closer ties in Kim's first state visit",
+    "titleEn": "North Korea and China pledged closer ties in Kim's first state visit",
+    "summaryZh": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+    "summaryEn": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-6-3f70ad1fe276",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+    "titleEn": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+    "summaryZh": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
+    "summaryEn": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+    ]
+  },
+  {
+    "id": "rss-7-d7c3fed982dc",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "US judge pauses planned firing squad execution of Fort Hood attacker",
-    "titleEn": "US judge pauses planned firing squad execution of Fort Hood attacker",
-    "summaryZh": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
-    "summaryEn": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+    "titleEn": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+    "summaryZh": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Be",
+    "summaryEn": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "冲突与安全"
     ],
     "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-4-0cc2de195dc9",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Anthropic says it has found theoretical weaknesses in encryption technology",
-    "titleEn": "Anthropic says it has found theoretical weaknesses in encryption technology",
-    "summaryZh": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-    "summaryEn": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-5-f7d870e15330",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-    "titleEn": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-    "summaryZh": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-    "summaryEn": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-6-210ef30ac0d2",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Ukrainians adapt to Russian attacks on railway system",
-    "titleEn": "Ukrainians adapt to Russian attacks on railway system",
-    "summaryZh": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
-    "summaryEn": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system"
+      "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
     ]
   },
   {
-    "id": "rss-7-36887d770b95",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Canadian government detects suspected AI-assisted cyberattack",
-    "titleEn": "Canadian government detects suspected AI-assisted cyberattack",
-    "summaryZh": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and service",
-    "summaryEn": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
-    ]
-  },
-  {
-    "id": "rss-8-c0d79241115b",
+    "id": "rss-8-419aec6fd7dd",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-    "titleEn": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-    "summaryZh": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his forei",
-    "summaryEn": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
+    "titleZh": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+    "titleEn": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+    "summaryZh": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw",
+    "summaryEn": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -164,39 +164,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+      "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
     ]
   },
   {
-    "id": "rss-9-7a83359211c7",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-    "titleEn": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-    "summaryZh": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon",
-    "summaryEn": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
-    ]
-  },
-  {
-    "id": "rss-10-b55aab973ae8",
+    "id": "rss-9-ae3e519d5d46",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-    "titleEn": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-    "summaryZh": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
-    "summaryEn": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+    "titleZh": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+    "titleEn": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+    "summaryZh": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep t",
+    "summaryEn": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -206,11 +185,74 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
+      "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge"
     ]
   },
   {
-    "id": "rss-11-bab1ad8ae740",
+    "id": "rss-10-7471d87a51ff",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+    "titleEn": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+    "summaryZh": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-a",
+    "summaryEn": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
+    ]
+  },
+  {
+    "id": "rss-11-b38e9e16f5c3",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+    "titleEn": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+    "summaryZh": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alli",
+    "summaryEn": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
+    ]
+  },
+  {
+    "id": "rss-12-7241bf264b34",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+    "titleEn": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+    "summaryZh": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello w",
+    "summaryEn": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera"
+    ]
+  },
+  {
+    "id": "rss-13-bab1ad8ae740",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +273,7 @@
     ]
   },
   {
-    "id": "rss-12-f03baaa219c7",
+    "id": "rss-14-f03baaa219c7",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -252,7 +294,7 @@
     ]
   },
   {
-    "id": "rss-13-5164d19f2cb8",
+    "id": "rss-15-5164d19f2cb8",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -273,56 +315,14 @@
     ]
   },
   {
-    "id": "rss-14-4ea9865f2a26",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-    "titleEn": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-    "summaryZh": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway ",
-    "summaryEn": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway"
-    ]
-  },
-  {
-    "id": "rss-15-9d648dc5468e",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-    "titleEn": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-    "summaryZh": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national park A Swiss tourist has been killed and British and American",
-    "summaryEn": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national park A Swiss tourist has been killed and British and American tourists have been injured when a group of hikers encountered a herd of elephan",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon"
-    ]
-  },
-  {
-    "id": "rss-16-c41db6b5722f",
+    "id": "rss-16-12fad4706542",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Euro zone inflation eases from three-year high — but rate hike still looms",
-    "titleEn": "Euro zone inflation eases from three-year high — but rate hike still looms",
-    "summaryZh": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-    "summaryEn": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+    "titleZh": "Private companies added 76,000 jobs in November, close to expectations",
+    "titleEn": "Private companies added 76,000 jobs in November, close to expectations",
+    "summaryZh": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+    "summaryEn": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
     "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -332,39 +332,18 @@
       "CNBC Economy"
     ],
     "sourceUrls": [
-      "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+      "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
     ]
   },
   {
-    "id": "rss-17-ef792c179ca8",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "South Korea exports more than double in November as chip shipments surge 265%",
-    "titleEn": "South Korea exports more than double in November as chip shipments surge 265%",
-    "summaryZh": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
-    "summaryEn": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
-    ]
-  },
-  {
-    "id": "rss-18-2b22162732a8",
+    "id": "rss-17-73026f697450",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-    "titleEn": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-    "summaryZh": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
-    "summaryEn": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+    "titleZh": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+    "titleEn": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+    "summaryZh": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
+    "summaryEn": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
     "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -374,18 +353,18 @@
       "CNBC Economy"
     ],
     "sourceUrls": [
-      "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+      "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
     ]
   },
   {
-    "id": "rss-19-7bb6537c7980",
+    "id": "rss-18-5e353cb19790",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "India’s economy expands 7.9%, making room for a central bank rate hike",
-    "titleEn": "India’s economy expands 7.9%, making room for a central bank rate hike",
-    "summaryZh": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
-    "summaryEn": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+    "titleZh": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "titleEn": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "summaryZh": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+    "summaryEn": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
     "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -395,39 +374,60 @@
       "CNBC Economy"
     ],
     "sourceUrls": [
-      "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+      "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
     ]
   },
   {
-    "id": "rss-20-6a8f5f437645",
-    "category": "tech",
+    "id": "rss-19-960bb592f6ee",
+    "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-    "titleEn": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-    "summaryZh": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-    "summaryEn": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+    "titleZh": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+    "titleEn": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+    "summaryZh": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+    "summaryEn": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
     "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "经济财经"
     ],
     "sources": [
       "CNBC Economy"
     ],
     "sourceUrls": [
-      "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+      "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
     ]
   },
   {
-    "id": "rss-21-ed7669a97ff7",
+    "id": "rss-20-3fa66f0b8c99",
+    "category": "economy",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Job openings rose in October to highest level in more than two years",
+    "titleEn": "Job openings rose in October to highest level in more than two years",
+    "summaryZh": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+    "summaryEn": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "经济财经"
+    ],
+    "sources": [
+      "CNBC Economy"
+    ],
+    "sourceUrls": [
+      "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+    ]
+  },
+  {
+    "id": "rss-21-63473067b999",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "titleEn": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "summaryZh": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-    "summaryEn": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "titleZh": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "titleEn": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "summaryZh": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "summaryEn": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+      "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
     ]
   },
   {
-    "id": "rss-22-10b1c8b2dabe",
+    "id": "rss-22-8b74ab21a92f",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-    "titleEn": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-    "summaryZh": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-    "summaryEn": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "titleZh": "Android’s new voice broadcasting feature could make noisy places more accessible",
+    "titleEn": "Android’s new voice broadcasting feature could make noisy places more accessible",
+    "summaryZh": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+    "summaryEn": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+      "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"
     ]
   },
   {
-    "id": "rss-23-1e515b5aea2e",
+    "id": "rss-23-28c6317fa244",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Eight Sleep offers free replacements after update disables some of its older devices",
-    "titleEn": "Eight Sleep offers free replacements after update disables some of its older devices",
-    "summaryZh": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
-    "summaryEn": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
+    "titleZh": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "titleEn": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "summaryZh": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+    "summaryEn": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+      "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
     ]
   },
   {
-    "id": "rss-24-07bf6b59165b",
+    "id": "rss-24-757639fcc211",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-    "titleEn": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-    "summaryZh": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
-    "summaryEn": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
+    "titleZh": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "titleEn": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "summaryZh": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+    "summaryEn": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+      "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
     ]
   },
   {
-    "id": "rss-25-e147b32a9522",
+    "id": "rss-25-41328f205525",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Allstate’s tech outage enters second week as some systems come back online",
-    "titleEn": "Allstate’s tech outage enters second week as some systems come back online",
-    "summaryZh": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-    "summaryEn": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+    "titleZh": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+    "titleEn": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+    "summaryZh": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+    "summaryEn": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,18 +521,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+      "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/"
     ]
   },
   {
-    "id": "rss-26-acd68f20257b",
+    "id": "rss-26-fb7fe352531b",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
-    "titleEn": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
-    "summaryZh": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11468-6 Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
-    "summaryEn": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11468-6 Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+    "titleZh": "Cracked: researchers solve the paradox of eggshells’ strength",
+    "titleEn": "Cracked: researchers solve the paradox of eggshells’ strength",
+    "summaryZh": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1 A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch",
+    "summaryEn": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1 A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -542,39 +542,18 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/s41586-026-11468-6"
+      "https://www.nature.com/articles/d41586-026-03931-1"
     ]
   },
   {
-    "id": "rss-27-71c0e9c3990d",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
-    "titleEn": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
-    "summaryZh": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11472-w Author Correction: Assembly of functionally integrated human forebrain spheroids",
-    "summaryEn": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11472-w Author Correction: Assembly of functionally integrated human forebrain spheroids",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/s41586-026-11472-w"
-    ]
-  },
-  {
-    "id": "rss-28-8f54e1c3fba5",
+    "id": "rss-27-0b6d12d88ba4",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Biologists are learning to love quantum computers. Here’s why",
-    "titleEn": "Biologists are learning to love quantum computers. Here’s why",
-    "summaryZh": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03882-7 Quantum computing is starting to assist developments in the life sciences — and might even have found its",
-    "summaryEn": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03882-7 Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
+    "titleZh": "‘Ghost’ ships revealed by microphone-toting seabirds",
+    "titleEn": "‘Ghost’ ships revealed by microphone-toting seabirds",
+    "summaryZh": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5 Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
+    "summaryEn": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5 Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -584,18 +563,18 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03882-7"
+      "https://www.nature.com/articles/d41586-026-03903-5"
     ]
   },
   {
-    "id": "rss-29-81d5f8e1de2b",
+    "id": "rss-28-0200ec3ee984",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
-    "titleEn": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
-    "summaryZh": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6 An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas ha",
-    "summaryEn": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6 An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery.",
+    "titleZh": "Second light",
+    "titleEn": "Second light",
+    "summaryZh": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03524-y Another round?",
+    "summaryEn": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03524-y Another round?",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -605,39 +584,60 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03883-6"
+      "https://www.nature.com/articles/d41586-026-03524-y"
     ]
   },
   {
-    "id": "rss-30-65c314817eb5",
-    "category": "tech",
+    "id": "rss-29-f9cb11ef8ddb",
+    "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Fisheries are smarter — but will they be sustainable?",
-    "titleEn": "Fisheries are smarter — but will they be sustainable?",
-    "summaryZh": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3 Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if",
-    "summaryEn": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3 Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
+    "titleZh": "Inverted shock waves turn gas physics upside down",
+    "titleEn": "Inverted shock waves turn gas physics upside down",
+    "summaryZh": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — ",
+    "summaryEn": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time.",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "科学健康"
     ],
     "sources": [
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03886-3"
+      "https://www.nature.com/articles/d41586-026-03616-9"
     ]
   },
   {
-    "id": "rss-31-e98ed3334e83",
+    "id": "rss-30-188a3e402d25",
+    "category": "science",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Ice-age France witnessed various population influxes",
+    "titleEn": "Ice-age France witnessed various population influxes",
+    "summaryZh": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4 Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has re",
+    "summaryEn": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4 Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe and even Siberia moved to the region. Th",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科学健康"
+    ],
+    "sources": [
+      "Nature News"
+    ],
+    "sourceUrls": [
+      "https://www.nature.com/articles/d41586-026-03289-4"
+    ]
+  },
+  {
+    "id": "rss-31-88edd022fd50",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Palestine solidarity on display in Turkish football",
-    "titleEn": "Palestine solidarity on display in Turkish football",
-    "summaryZh": "Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul.",
-    "summaryEn": "Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul.",
+    "titleZh": "Newcastle vs Manchester United LIVE: Premier League",
+    "titleEn": "Newcastle vs Manchester United LIVE: Premier League",
+    "summaryZh": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+    "summaryEn": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,18 +647,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss"
+      "https://www.aljazeera.com/sports/liveblog/2026/12/2/newcastle-vs-manchester-united-live-premier-league?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-a96d0474f484",
+    "id": "rss-32-16aa7a185ff5",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Israeli settlers target churches in attacks on Palestinian villages",
-    "titleEn": "Israeli settlers target churches in attacks on Palestinian villages",
-    "summaryZh": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
-    "summaryEn": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+    "titleZh": "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
+    "titleEn": "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
+    "summaryZh": "War survivors in Lebanon and Iraq find creative ways of processing their trauma through drama, art and self-expression.",
+    "summaryEn": "War survivors in Lebanon and Iraq find creative ways of processing their trauma through drama, art and self-expression.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,18 +668,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
+      "https://www.aljazeera.com/video/al-jazeera-world/2026/12/2/witnessing-the-wounds-war-survivors-in-lebanon-and-iraq-heal-through-art?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-33-40bb5b4cbd26",
+    "id": "rss-33-0f3b58006a52",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
-    "titleEn": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
-    "summaryZh": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm's technology.",
-    "summaryEn": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm's technology.",
+    "titleZh": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+    "titleEn": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+    "summaryZh": "Police say buildings and vehicles destroyed by mobs as separatists say attacks are retaliation for military operations.",
+    "summaryEn": "Police say buildings and vehicles destroyed by mobs as separatists say attacks are retaliation for military operations.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -689,18 +689,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-feecc69555d1",
+    "id": "rss-34-008b062e3b37",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "UN investigation says Israel likely committed war crimes in Lebanon",
-    "titleEn": "UN investigation says Israel likely committed war crimes in Lebanon",
-    "summaryZh": "Lebanon says Israeli attacks since March have killed more than 4,300 people.",
-    "summaryEn": "Lebanon says Israeli attacks since March have killed more than 4,300 people.",
+    "titleZh": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
+    "titleEn": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
+    "summaryZh": "The US, China and Russia move to weaponise space, prompting concerns about future global security.",
+    "summaryEn": "The US, China and Russia move to weaponise space, prompting concerns about future global security.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -710,28 +710,28 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-35-742e323770bd",
-    "category": "security",
+    "id": "rss-35-d59f5535a854",
+    "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
-    "titleEn": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
-    "summaryZh": "'Their opinions don't hold any value' and 'neither have they anything to offer to Indian cricket', Gautam Gambhir said.",
-    "summaryEn": "'Their opinions don't hold any value' and 'neither have they anything to offer to Indian cricket', Gautam Gambhir said.",
+    "titleZh": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
+    "titleEn": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
+    "summaryZh": "Yemen's separatist Southern Transitional Council sees an opportunity to capitalise on government losses to the Houthis.",
+    "summaryEn": "Yemen's separatist Southern Transitional Council sees an opportunity to capitalise on government losses to the Houthis.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "科技"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss"
+      "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss"
     ]
   }
 ]
