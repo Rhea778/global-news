@@ -1,13 +1,34 @@
 [
   {
-    "id": "rss-1-91357d3317b1",
+    "id": "rss-1-21a6cb4d8951",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Five dead in serious incident at Russian nuclear centre, officials say",
+    "titleEn": "Five dead in serious incident at Russian nuclear centre, officials say",
+    "summaryZh": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+    "summaryEn": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-2-91357d3317b1",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
     "titleZh": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
     "titleEn": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "summaryZh": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
-    "summaryEn": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+    "summaryZh": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+    "summaryEn": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -21,56 +42,14 @@
     ]
   },
   {
-    "id": "rss-2-e79e1d658c73",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Tech companies issue urgent call for advanced security over AI threat",
-    "titleEn": "Tech companies issue urgent call for advanced security over AI threat",
-    "summaryZh": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-    "summaryEn": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-3-79e6a29c5f8f",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-    "titleEn": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-    "summaryZh": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-    "summaryEn": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-4-5256a530d38e",
+    "id": "rss-3-d191860275e4",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Ethiopia backs plans for Prime Minister Abiy to become president",
-    "titleEn": "Ethiopia backs plans for Prime Minister Abiy to become president",
-    "summaryZh": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-    "summaryEn": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+    "titleZh": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+    "titleEn": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+    "summaryZh": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+    "summaryEn": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -80,18 +59,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-5-91ebe589a2fc",
+    "id": "rss-4-a22bcaa526a2",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "China seeks to regulate relationships between humans and robots",
-    "titleEn": "China seeks to regulate relationships between humans and robots",
-    "summaryZh": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-    "summaryEn": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+    "titleZh": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+    "titleEn": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+    "summaryZh": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+    "summaryEn": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -101,11 +80,95 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-6-04aedff96e38",
+    "id": "rss-5-008f234d12a6",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Exiled opposition leader Edmundo González returns to Venezuela",
+    "titleEn": "Exiled opposition leader Edmundo González returns to Venezuela",
+    "summaryZh": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+    "summaryEn": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-6-8427f991981a",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "They left Iraq for a better life. They died on the front lines of Russia's war",
+    "titleEn": "They left Iraq for a better life. They died on the front lines of Russia's war",
+    "summaryZh": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukra",
+    "summaryEn": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries"
+    ]
+  },
+  {
+    "id": "rss-7-62210359ba78",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Head of Nobel Peace Prize committee won't get second term in rare move",
+    "titleEn": "Head of Nobel Peace Prize committee won't get second term in rare move",
+    "summaryZh": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the ",
+    "summaryEn": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+    ]
+  },
+  {
+    "id": "rss-8-a46ebe4b599e",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+    "titleEn": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+    "summaryZh": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the coun",
+    "summaryEn": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+    ]
+  },
+  {
+    "id": "rss-9-04aedff96e38",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -126,7 +189,7 @@
     ]
   },
   {
-    "id": "rss-7-9a477b28c644",
+    "id": "rss-10-9a477b28c644",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -147,70 +210,28 @@
     ]
   },
   {
-    "id": "rss-8-b9d9152efe75",
+    "id": "rss-11-8e60e901a1e6",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-    "titleEn": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-    "summaryZh": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an ",
-    "summaryEn": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+    "titleEn": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+    "summaryZh": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirm",
+    "summaryEn": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal fire",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "国际时政"
     ],
     "sources": [
-      "NPR World"
+      "The Guardian"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
+      "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe"
     ]
   },
   {
-    "id": "rss-9-86dab7a8b5fe",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-    "titleEn": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-    "summaryZh": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
-    "summaryEn": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
-    ]
-  },
-  {
-    "id": "rss-10-c5359d5fe501",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "'Crazy' November record heat hit levels not expected until the 2030s",
-    "titleEn": "'Crazy' November record heat hit levels not expected until the 2030s",
-    "summaryZh": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"",
-    "summaryEn": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
-    ]
-  },
-  {
-    "id": "rss-11-7a58829d9927",
+    "id": "rss-12-7a58829d9927",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +252,7 @@
     ]
   },
   {
-    "id": "rss-12-56152db95f9d",
+    "id": "rss-13-56152db95f9d",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -252,7 +273,7 @@
     ]
   },
   {
-    "id": "rss-13-60378f959994",
+    "id": "rss-14-60378f959994",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -273,7 +294,7 @@
     ]
   },
   {
-    "id": "rss-14-b38e9e16f5c3",
+    "id": "rss-15-b38e9e16f5c3",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -294,28 +315,49 @@
     ]
   },
   {
-    "id": "rss-15-7241bf264b34",
-    "category": "world",
+    "id": "rss-16-1378d28890b0",
+    "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-    "titleEn": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-    "summaryZh": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello w",
-    "summaryEn": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+    "titleEn": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+    "summaryZh": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+    "summaryEn": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "国际时政"
+      "经济财经"
     ],
     "sources": [
-      "The Guardian"
+      "CNBC Economy"
     ],
     "sourceUrls": [
-      "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera"
+      "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
     ]
   },
   {
-    "id": "rss-16-19a73cd60c57",
+    "id": "rss-17-b9dd7efd43a5",
+    "category": "economy",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "The big November jobs report will be released Friday. Here's what to expect",
+    "titleEn": "The big November jobs report will be released Friday. Here's what to expect",
+    "summaryZh": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+    "summaryEn": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "经济财经"
+    ],
+    "sources": [
+      "CNBC Economy"
+    ],
+    "sourceUrls": [
+      "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+    ]
+  },
+  {
+    "id": "rss-18-19a73cd60c57",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
@@ -336,7 +378,7 @@
     ]
   },
   {
-    "id": "rss-17-9c5b7cb2b0af",
+    "id": "rss-19-9c5b7cb2b0af",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -357,7 +399,7 @@
     ]
   },
   {
-    "id": "rss-18-12fad4706542",
+    "id": "rss-20-12fad4706542",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -378,56 +420,14 @@
     ]
   },
   {
-    "id": "rss-19-73026f697450",
-    "category": "economy",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-    "titleEn": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-    "summaryZh": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-    "summaryEn": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "经济财经"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
-    ]
-  },
-  {
-    "id": "rss-20-5e353cb19790",
-    "category": "economy",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-    "titleEn": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-    "summaryZh": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-    "summaryEn": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "经济财经"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
-    ]
-  },
-  {
-    "id": "rss-21-7f7949af0e25",
+    "id": "rss-21-4b0e4bb5bd06",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "The most important indicator in AI hasn’t turned red yet",
-    "titleEn": "The most important indicator in AI hasn’t turned red yet",
-    "summaryZh": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "summaryEn": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "titleZh": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "titleEn": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "summaryZh": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+    "summaryEn": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+      "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
     ]
   },
   {
-    "id": "rss-22-03329e0b5db7",
+    "id": "rss-22-b7f74c27be38",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "titleEn": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "summaryZh": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-    "summaryEn": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "titleZh": "T. Rowe Price raises $880M for late-stage startups",
+    "titleEn": "T. Rowe Price raises $880M for late-stage startups",
+    "summaryZh": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+    "summaryEn": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+      "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
     ]
   },
   {
-    "id": "rss-23-bba24feddeba",
+    "id": "rss-23-8b6fa013cae6",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "YouTube TV’s base plan price is increasing by $7",
-    "titleEn": "YouTube TV’s base plan price is increasing by $7",
-    "summaryZh": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-    "summaryEn": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+    "titleZh": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "titleEn": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "summaryZh": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Mega",
+    "summaryEn": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,39 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+      "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
     ]
   },
   {
-    "id": "rss-24-a4af4f6cddf1",
+    "id": "rss-24-65c68bfa98c8",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "titleEn": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "summaryZh": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "summaryEn": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    ]
+  },
+  {
+    "id": "rss-25-7bf895e2113e",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-    "titleEn": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-    "summaryZh": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-    "summaryEn": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+    "titleZh": "Inference startup Baseten raises $3B at $30B valuation",
+    "titleEn": "Inference startup Baseten raises $3B at $30B valuation",
+    "summaryZh": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+    "summaryEn": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,32 +521,53 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"
+      "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
     ]
   },
   {
-    "id": "rss-25-d07b00c3139d",
+    "id": "rss-26-8af9db9bde62",
+    "category": "science",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "A rare runaway pulsar hurtles away from home",
+    "titleEn": "A rare runaway pulsar hurtles away from home",
+    "summaryZh": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned th",
+    "summaryEn": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科学健康"
+    ],
+    "sources": [
+      "Nature News"
+    ],
+    "sourceUrls": [
+      "https://www.nature.com/articles/d41586-026-03915-1"
+    ]
+  },
+  {
+    "id": "rss-27-ff5fdb2a5a74",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Google’s newest app is a collaborative game builder, Pillowfort",
-    "titleEn": "Google’s newest app is a collaborative game builder, Pillowfort",
-    "summaryZh": "Pillowfort will be available users aged 18 and above at launch",
-    "summaryEn": "Pillowfort will be available users aged 18 and above at launch",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "What the world’s biggest AI research conference reveals about the future of the field",
+    "titleEn": "What the world’s biggest AI research conference reveals about the future of the field",
+    "summaryZh": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+    "summaryEn": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "科技"
     ],
     "sources": [
-      "TechCrunch"
+      "Nature News"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
+      "https://www.nature.com/articles/d41586-026-02726-8"
     ]
   },
   {
-    "id": "rss-26-0f7719357959",
+    "id": "rss-28-0f7719357959",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
@@ -546,7 +588,7 @@
     ]
   },
   {
-    "id": "rss-27-f1d0be4b3316",
+    "id": "rss-29-f1d0be4b3316",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
@@ -567,7 +609,7 @@
     ]
   },
   {
-    "id": "rss-28-cced5c2c4999",
+    "id": "rss-30-cced5c2c4999",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
@@ -588,56 +630,77 @@
     ]
   },
   {
-    "id": "rss-29-c49f697263fc",
+    "id": "rss-31-ceb136f07c1f",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Iraq’s prime minister has authority, but he is still searching for control",
+    "titleEn": "Iraq’s prime minister has authority, but he is still searching for control",
+    "summaryZh": "A fiscal crisis, judicial backing and US pressure offer al-Zaidi a rare opportunity to reassert state control.",
+    "summaryEn": "A fiscal crisis, judicial backing and US pressure offer al-Zaidi a rare opportunity to reassert state control.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-32-b264f129765e",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+    "titleEn": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+    "summaryZh": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+    "summaryEn": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-33-99efecc542af",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-    "titleEn": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-    "summaryZh": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5 The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
-    "summaryEn": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5 The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+    "titleEn": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+    "summaryZh": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+    "summaryEn": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "科技"
     ],
     "sources": [
-      "Nature News"
+      "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03876-5"
+      "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-30-9f1c34657637",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Jon Clardy obituary: virtuosic detective of natural molecules",
-    "titleEn": "Jon Clardy obituary: virtuosic detective of natural molecules",
-    "summaryZh": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemist",
-    "summaryEn": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03893-4"
-    ]
-  },
-  {
-    "id": "rss-31-b1a1b618d927",
+    "id": "rss-34-841d8ae6874a",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Masked French police attack protesters outside high school",
-    "titleEn": "Masked French police attack protesters outside high school",
-    "summaryZh": "Masked French police officers violently dispersed student protesters and their parents outside a high school.",
-    "summaryEn": "Masked French police officers violently dispersed student protesters and their parents outside a high school.",
+    "titleZh": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+    "titleEn": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+    "summaryZh": "Duterte faces questions about her wealth, business and real estate holdings while taking the stand for the first time.",
+    "summaryEn": "Duterte faces questions about her wealth, business and real estate holdings while taking the stand for the first time.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,18 +710,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-907e39c4b352",
+    "id": "rss-35-31b6a3bbb634",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "UK court finds eight activists guilty over break-in at Israel-linked firm",
-    "titleEn": "UK court finds eight activists guilty over break-in at Israel-linked firm",
-    "summaryZh": "Prosecutor alleged the group targeted the factory because of its links to Elbit Systems.",
-    "summaryEn": "Prosecutor alleged the group targeted the factory because of its links to Elbit Systems.",
+    "titleZh": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+    "titleEn": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+    "summaryZh": "Portland Trail Blazers beat Utah Jazz 118-109 in NBA as Deni Avdija shines. Miami Heat and Cleveland Cavaliers also win.",
+    "summaryEn": "Portland Trail Blazers beat Utah Jazz 118-109 in NBA as Deni Avdija shines. Miami Heat and Cleveland Cavaliers also win.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,70 +731,7 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-33-8855a8876768",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-    "titleEn": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-    "summaryZh": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
-    "summaryEn": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-34-fbd59a679532",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Eisenkot’s push to form Israel government leaves Bennett isolated",
-    "titleEn": "Eisenkot’s push to form Israel government leaves Bennett isolated",
-    "summaryZh": "Israel's Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition",
-    "summaryEn": "Israel's Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-35-840e10ddb551",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Bitcoin plunges on encryption warnings",
-    "titleEn": "Bitcoin plunges on encryption warnings",
-    "summaryZh": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
-    "summaryEn": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss"
+      "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win?traffic_source=rss"
     ]
   }
 ]
