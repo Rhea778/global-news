@@ -1,55 +1,13 @@
 [
   {
-    "id": "rss-1-6b1a785933cd",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "US military executes Fort Hood attacker by firing squad",
-    "titleEn": "US military executes Fort Hood attacker by firing squad",
-    "summaryZh": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "summaryEn": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-2-2e85b3299bc6",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "titleEn": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "summaryZh": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "summaryEn": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-3-c9f14771e096",
+    "id": "rss-1-14a8d807763d",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-    "titleEn": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-    "summaryZh": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-    "summaryEn": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+    "titleZh": "Eisenkot says he's ready to form Israeli government",
+    "titleEn": "Eisenkot says he's ready to form Israeli government",
+    "summaryZh": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+    "summaryEn": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,18 +17,39 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-5a3726782f9e",
+    "id": "rss-2-c2be529a29b1",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "titleEn": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "summaryZh": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "summaryEn": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-3-1e53381cd9fe",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-    "titleEn": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-    "summaryZh": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-    "summaryEn": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "titleZh": "One year on from Bondi Beach shooting, Australia remembers",
+    "titleEn": "One year on from Bondi Beach shooting, Australia remembers",
+    "summaryZh": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+    "summaryEn": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -80,81 +59,144 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-5-00d160a730dc",
+    "id": "rss-4-d259017cb711",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+    "titleEn": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+    "summaryZh": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+    "summaryEn": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-5-7d2cf96fe77e",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "titleEn": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "summaryZh": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+    "summaryEn": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-6-bdfabd90c5c3",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Israel's Gadi Eisenkot announces formation of government",
+    "titleEn": "Israel's Gadi Eisenkot announces formation of government",
+    "summaryZh": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+    "summaryEn": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+    ]
+  },
+  {
+    "id": "rss-7-3a631a4b062a",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+    "titleEn": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+    "summaryZh": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Sy",
+    "summaryEn": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future"
+    ]
+  },
+  {
+    "id": "rss-8-0d6cb3eadc1b",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+    "titleEn": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+    "summaryZh": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime m",
+    "summaryEn": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    ]
+  },
+  {
+    "id": "rss-9-8fddb83a77c5",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "titleEn": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "summaryZh": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "summaryEn": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "titleEn": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "summaryZh": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in",
+    "summaryEn": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "科技"
     ],
     "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-6-59cd9f504633",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Young Nigerians going off campus and getting online as social media industry booms",
-    "titleEn": "Young Nigerians going off campus and getting online as social media industry booms",
-    "summaryZh": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-    "summaryEn": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms"
+      "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
     ]
   },
   {
-    "id": "rss-7-86a1855f68b8",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-    "titleEn": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-    "summaryZh": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
-    "summaryEn": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
-    ]
-  },
-  {
-    "id": "rss-8-2dff3cc8cd24",
+    "id": "rss-10-bb6928ba60b8",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-    "titleEn": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-    "summaryZh": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including",
-    "summaryEn": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+    "titleZh": "Israeli strike kills Hamas military chief in Gaza",
+    "titleEn": "Israeli strike kills Hamas military chief in Gaza",
+    "summaryZh": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+    "summaryEn": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -164,49 +206,7 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
-    ]
-  },
-  {
-    "id": "rss-9-86887f0c1fce",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Planes drop leaflets over Havana calling for free Cuban elections",
-    "titleEn": "Planes drop leaflets over Havana calling for free Cuban elections",
-    "summaryZh": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-govern",
-    "summaryEn": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
-    ]
-  },
-  {
-    "id": "rss-10-f78935d1eda3",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Moscow demands the release of a Russian TV journalist in ICE custody",
-    "titleEn": "Moscow demands the release of a Russian TV journalist in ICE custody",
-    "summaryZh": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry s",
-    "summaryEn": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko"
+      "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
     ]
   },
   {
@@ -315,7 +315,28 @@
     ]
   },
   {
-    "id": "rss-16-5683151c8f76",
+    "id": "rss-16-1e6468f138e9",
+    "category": "economy",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "titleEn": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "summaryZh": "Modern China's first generation of entrepreneurs face a business transition test.",
+    "summaryEn": "Modern China's first generation of entrepreneurs face a business transition test.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "经济财经"
+    ],
+    "sources": [
+      "CNBC Economy"
+    ],
+    "sourceUrls": [
+      "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+    ]
+  },
+  {
+    "id": "rss-17-5683151c8f76",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -336,7 +357,7 @@
     ]
   },
   {
-    "id": "rss-17-10196f4d5359",
+    "id": "rss-18-10196f4d5359",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -357,7 +378,7 @@
     ]
   },
   {
-    "id": "rss-18-b1dbc236e7ba",
+    "id": "rss-19-b1dbc236e7ba",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -378,7 +399,7 @@
     ]
   },
   {
-    "id": "rss-19-1378d28890b0",
+    "id": "rss-20-1378d28890b0",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -399,35 +420,14 @@
     ]
   },
   {
-    "id": "rss-20-b9dd7efd43a5",
-    "category": "economy",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "The big November jobs report will be released Friday. Here's what to expect",
-    "titleEn": "The big November jobs report will be released Friday. Here's what to expect",
-    "summaryZh": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-    "summaryEn": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "经济财经"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
-    ]
-  },
-  {
-    "id": "rss-21-03ab832ce195",
+    "id": "rss-21-f336363ab7e2",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "titleEn": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summaryZh": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "summaryEn": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "titleZh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "titleEn": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "summaryZh": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "summaryEn": "Anything is recommending that its app-building customers migrate to rival Replit.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
     ]
   },
   {
-    "id": "rss-22-ad0bab3d154f",
+    "id": "rss-22-1280a6591c24",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "titleEn": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "summaryZh": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "summaryEn": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "titleZh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "titleEn": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "summaryZh": "This was probably inevitable.",
+    "summaryEn": "This was probably inevitable.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
     ]
   },
   {
-    "id": "rss-23-601ea175c07c",
+    "id": "rss-23-ab3860f6a0d5",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-    "titleEn": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-    "summaryZh": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-    "summaryEn": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+    "titleZh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "titleEn": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "summaryZh": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "summaryEn": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
+      "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
     ]
   },
   {
-    "id": "rss-24-8925283b2a21",
+    "id": "rss-24-f59df39c0dc9",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Jensen Huang does not recall",
-    "titleEn": "Jensen Huang does not recall",
-    "summaryZh": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-    "summaryEn": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "titleZh": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+    "titleEn": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+    "summaryZh": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "summaryEn": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+      "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
     ]
   },
   {
-    "id": "rss-25-f2f0fc4c3414",
+    "id": "rss-25-e6b718ed3859",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Pebble’s $75 ring puts AI agents at your fingertips",
-    "titleEn": "Pebble’s $75 ring puts AI agents at your fingertips",
-    "summaryZh": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-    "summaryEn": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+    "titleZh": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "titleEn": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "summaryZh": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "summaryEn": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,7 +521,7 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
     ]
   },
   {
@@ -630,35 +630,35 @@
     ]
   },
   {
-    "id": "rss-31-5c70056e5ce7",
-    "category": "security",
+    "id": "rss-31-0851ba76c2dd",
+    "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-    "titleEn": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-    "summaryZh": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-    "summaryEn": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
+    "titleZh": "American detained by Israel, US Embassy refused to help",
+    "titleEn": "American detained by Israel, US Embassy refused to help",
+    "summaryZh": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
+    "summaryEn": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "科技"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-48dea70c03d8",
+    "id": "rss-32-12ceff8f1893",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Grenade injures Lebanese security forces during Hezbollah protests",
-    "titleEn": "Grenade injures Lebanese security forces during Hezbollah protests",
-    "summaryZh": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
-    "summaryEn": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+    "titleZh": "Pakistan says huge car bomb used in mine attack, blames India",
+    "titleEn": "Pakistan says huge car bomb used in mine attack, blames India",
+    "summaryZh": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
+    "summaryEn": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,18 +668,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-33-eeed6ce1aa38",
+    "id": "rss-33-c5f86405d45c",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-    "titleEn": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-    "summaryZh": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-    "summaryEn": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
+    "titleZh": "Eisenkot wants to be different from Netanyahu",
+    "titleEn": "Eisenkot wants to be different from Netanyahu",
+    "summaryZh": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+    "summaryEn": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -689,18 +689,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-4800a86dab7f",
+    "id": "rss-34-dfeb4c0a3aaf",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-    "titleEn": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-    "summaryZh": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-    "summaryEn": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+    "titleZh": "Context as Eisenkot says he has formed a new government in Israel",
+    "titleEn": "Context as Eisenkot says he has formed a new government in Israel",
+    "summaryZh": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
+    "summaryEn": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -710,18 +710,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-35-ba1a61e9f476",
+    "id": "rss-35-d3b1aaddf368",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "France to slash Russian tourist visas by half in 2027",
-    "titleEn": "France to slash Russian tourist visas by half in 2027",
-    "summaryZh": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
-    "summaryEn": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
+    "titleZh": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+    "titleEn": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+    "summaryZh": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
+    "summaryEn": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -731,7 +731,7 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
     ]
   }
 ]
