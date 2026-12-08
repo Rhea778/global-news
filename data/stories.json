@@ -1,13 +1,13 @@
 [
   {
-    "id": "rss-1-14a8d807763d",
+    "id": "rss-1-7776b9a27a7f",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Eisenkot says he's ready to form Israeli government",
-    "titleEn": "Eisenkot says he's ready to form Israeli government",
-    "summaryZh": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-    "summaryEn": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+    "titleZh": "Two years after Assad, optimism gives way to realism in Syria",
+    "titleEn": "Two years after Assad, optimism gives way to realism in Syria",
+    "summaryZh": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+    "summaryEn": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,18 +17,60 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-c2be529a29b1",
+    "id": "rss-2-57c548053676",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "titleEn": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "summaryZh": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "summaryEn": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-3-556a7988fb22",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+    "titleEn": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+    "summaryZh": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+    "summaryEn": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-4-d98de1d2a21a",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "titleEn": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "summaryZh": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-    "summaryEn": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "titleZh": "North Koreans told to use app to donate for warships",
+    "titleEn": "North Koreans told to use app to donate for warships",
+    "summaryZh": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+    "summaryEn": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,18 +80,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-1e53381cd9fe",
+    "id": "rss-5-d6bd64037c62",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "One year on from Bondi Beach shooting, Australia remembers",
-    "titleEn": "One year on from Bondi Beach shooting, Australia remembers",
-    "summaryZh": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-    "summaryEn": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+    "titleZh": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+    "titleEn": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+    "summaryZh": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+    "summaryEn": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,53 +101,74 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-d259017cb711",
+    "id": "rss-6-50ad4f59abb1",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "titleEn": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "summaryZh": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-    "summaryEn": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+    "titleEn": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+    "summaryZh": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+    "summaryEn": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "国际时政"
     ],
     "sources": [
-      "BBC News"
+      "NPR World"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+      "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
     ]
   },
   {
-    "id": "rss-5-7d2cf96fe77e",
-    "category": "security",
+    "id": "rss-7-7111b130de10",
+    "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "New Yorkers march to honour immigrant chef killed in subway attack",
-    "titleEn": "New Yorkers march to honour immigrant chef killed in subway attack",
-    "summaryZh": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-    "summaryEn": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+    "titleEn": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+    "summaryZh": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing",
+    "summaryEn": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "国际时政"
     ],
     "sources": [
-      "BBC News"
+      "NPR World"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+      "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears"
     ]
   },
   {
-    "id": "rss-6-bdfabd90c5c3",
+    "id": "rss-8-0f0d7c228c6b",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+    "titleEn": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+    "summaryZh": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he",
+    "summaryEn": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+    ]
+  },
+  {
+    "id": "rss-9-bdfabd90c5c3",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -126,7 +189,7 @@
     ]
   },
   {
-    "id": "rss-7-3a631a4b062a",
+    "id": "rss-10-3a631a4b062a",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -147,70 +210,28 @@
     ]
   },
   {
-    "id": "rss-8-0d6cb3eadc1b",
+    "id": "rss-11-36a57506c03d",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-    "titleEn": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-    "summaryZh": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime m",
-    "summaryEn": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+    "titleEn": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+    "summaryZh": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Soma",
+    "summaryEn": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought the",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "国际时政"
     ],
     "sources": [
-      "NPR World"
+      "The Guardian"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+      "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen"
     ]
   },
   {
-    "id": "rss-9-8fddb83a77c5",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-    "titleEn": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-    "summaryZh": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in",
-    "summaryEn": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-    ]
-  },
-  {
-    "id": "rss-10-bb6928ba60b8",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Israeli strike kills Hamas military chief in Gaza",
-    "titleEn": "Israeli strike kills Hamas military chief in Gaza",
-    "summaryZh": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-    "summaryEn": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-    ]
-  },
-  {
-    "id": "rss-11-8e60e901a1e6",
+    "id": "rss-12-8e60e901a1e6",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +252,7 @@
     ]
   },
   {
-    "id": "rss-12-7a58829d9927",
+    "id": "rss-13-7a58829d9927",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -252,7 +273,7 @@
     ]
   },
   {
-    "id": "rss-13-56152db95f9d",
+    "id": "rss-14-56152db95f9d",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -273,7 +294,7 @@
     ]
   },
   {
-    "id": "rss-14-60378f959994",
+    "id": "rss-15-60378f959994",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -291,27 +312,6 @@
     ],
     "sourceUrls": [
       "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year"
-    ]
-  },
-  {
-    "id": "rss-15-b38e9e16f5c3",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-    "titleEn": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-    "summaryZh": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alli",
-    "summaryEn": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
     ]
   },
   {
@@ -420,14 +420,14 @@
     ]
   },
   {
-    "id": "rss-21-f336363ab7e2",
+    "id": "rss-21-b9c85b8a1882",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "titleEn": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "summaryZh": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "summaryEn": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "titleZh": "Instinct and DoorDash team up for agent-led deliveries",
+    "titleEn": "Instinct and DoorDash team up for agent-led deliveries",
+    "summaryZh": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "summaryEn": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
     ]
   },
   {
-    "id": "rss-22-1280a6591c24",
+    "id": "rss-22-b8f4e731b21d",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "titleEn": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "summaryZh": "This was probably inevitable.",
-    "summaryEn": "This was probably inevitable.",
+    "titleZh": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+    "titleEn": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+    "summaryZh": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+    "summaryEn": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+      "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
     ]
   },
   {
-    "id": "rss-23-ab3860f6a0d5",
+    "id": "rss-23-9b4ea3bd6d90",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "titleEn": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "summaryZh": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "summaryEn": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "titleZh": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "titleEn": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "summaryZh": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "summaryEn": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
     ]
   },
   {
-    "id": "rss-24-f59df39c0dc9",
+    "id": "rss-24-9c635c989ec3",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-    "titleEn": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-    "summaryZh": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-    "summaryEn": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "titleZh": "Suno wants to redefine what counts as AI-generated music with new label",
+    "titleEn": "Suno wants to redefine what counts as AI-generated music with new label",
+    "summaryZh": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "summaryEn": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+      "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
     ]
   },
   {
-    "id": "rss-25-e6b718ed3859",
+    "id": "rss-25-f23d278f39f8",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "titleEn": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "summaryZh": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-    "summaryEn": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "titleZh": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+    "titleEn": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+    "summaryZh": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+    "summaryEn": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,39 +521,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+      "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/"
     ]
   },
   {
-    "id": "rss-26-25ada52f2538",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-    "titleEn": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-    "summaryZh": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga ",
-    "summaryEn": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03994-0"
-    ]
-  },
-  {
-    "id": "rss-27-1950fdd376d1",
+    "id": "rss-26-2b7a026913bf",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-    "titleEn": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-    "summaryZh": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-    "summaryEn": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+    "titleZh": "Versatile antibody defangs two types of snake-venom toxins",
+    "titleEn": "Versatile antibody defangs two types of snake-venom toxins",
+    "summaryZh": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+    "summaryEn": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -563,39 +542,18 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/s41586-026-11503-6"
+      "https://www.nature.com/articles/d41586-026-03901-7"
     ]
   },
   {
-    "id": "rss-28-c63c40ba1e31",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "What’s going on with AI and Internet encryption?",
-    "titleEn": "What’s going on with AI and Internet encryption?",
-    "summaryZh": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migrati",
-    "summaryEn": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03989-x"
-    ]
-  },
-  {
-    "id": "rss-29-8af9db9bde62",
+    "id": "rss-27-fccfe15ca8d1",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "A rare runaway pulsar hurtles away from home",
-    "titleEn": "A rare runaway pulsar hurtles away from home",
-    "summaryZh": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned th",
-    "summaryEn": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+    "titleZh": "Nature ’s 10: Ten people who helped to shape science in 2026",
+    "titleEn": "Nature ’s 10: Ten people who helped to shape science in 2026",
+    "summaryZh": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-z A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring ",
+    "summaryEn": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-z A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the p",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -605,39 +563,144 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03915-1"
+      "https://www.nature.com/articles/d41586-026-03739-z"
     ]
   },
   {
-    "id": "rss-30-c3b7c97de346",
-    "category": "tech",
+    "id": "rss-28-3a8e8c027503",
+    "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-    "titleEn": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-    "summaryZh": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.",
-    "summaryEn": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.",
+    "titleZh": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+    "titleEn": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+    "summaryZh": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1 Andrew Robinson reviews five of the best science picks.",
+    "summaryEn": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1 Andrew Robinson reviews five of the best science picks.",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "科学健康"
     ],
     "sources": [
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03930-2"
+      "https://www.nature.com/articles/d41586-026-04002-1"
     ]
   },
   {
-    "id": "rss-31-0851ba76c2dd",
+    "id": "rss-29-e0ff74a2fd54",
+    "category": "science",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Photochemical deconstruction of alkenes into alkylating reagents",
+    "titleEn": "Photochemical deconstruction of alkenes into alkylating reagents",
+    "summaryZh": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7 Photochemical deconstruction of alkenes into alkylating reagents",
+    "summaryEn": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7 Photochemical deconstruction of alkenes into alkylating reagents",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科学健康"
+    ],
+    "sources": [
+      "Nature News"
+    ],
+    "sourceUrls": [
+      "https://www.nature.com/articles/s41586-026-11502-7"
+    ]
+  },
+  {
+    "id": "rss-30-6c09effd4f7c",
+    "category": "science",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Cracked — researchers solve the paradox of egg shells",
+    "titleEn": "Cracked — researchers solve the paradox of egg shells",
+    "summaryZh": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4 Strong but breakable bird eggs give up their secrets.",
+    "summaryEn": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4 Strong but breakable bird eggs give up their secrets.",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科学健康"
+    ],
+    "sources": [
+      "Nature News"
+    ],
+    "sourceUrls": [
+      "https://www.nature.com/articles/d41586-026-03990-4"
+    ]
+  },
+  {
+    "id": "rss-31-45c29a3560d4",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Attacks on water systems are now a common feature of war",
+    "titleEn": "Attacks on water systems are now a common feature of war",
+    "summaryZh": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
+    "summaryEn": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-32-cdb542d0200f",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "California sentences Park Fire arsonist to 34 years to life in prison",
+    "titleEn": "California sentences Park Fire arsonist to 34 years to life in prison",
+    "summaryZh": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+    "summaryEn": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-33-6f30154dd780",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Australian man arrested on suspicion of spying for China",
+    "titleEn": "Australian man arrested on suspicion of spying for China",
+    "summaryZh": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
+    "summaryEn": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-34-f8b50abff512",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "American detained by Israel, US Embassy refused to help",
-    "titleEn": "American detained by Israel, US Embassy refused to help",
-    "summaryZh": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
-    "summaryEn": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
+    "titleZh": "Failed UN leadership is failing UN staff",
+    "titleEn": "Failed UN leadership is failing UN staff",
+    "summaryZh": "The dismissal of 70 UNRWA staff is not meant to protect their colleagues. It is meant to appease the US and Israel.",
+    "summaryEn": "The dismissal of 70 UNRWA staff is not meant to protect their colleagues. It is meant to appease the US and Israel.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,18 +710,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss"
+      "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-12ceff8f1893",
+    "id": "rss-35-6ce916c03bb7",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Pakistan says huge car bomb used in mine attack, blames India",
-    "titleEn": "Pakistan says huge car bomb used in mine attack, blames India",
-    "summaryZh": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
-    "summaryEn": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
+    "titleZh": "Messi to consider football future ‘year by year’ after difficult period",
+    "titleEn": "Messi to consider football future ‘year by year’ after difficult period",
+    "summaryZh": "The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.",
+    "summaryEn": "The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,70 +731,7 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-33-c5f86405d45c",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Eisenkot wants to be different from Netanyahu",
-    "titleEn": "Eisenkot wants to be different from Netanyahu",
-    "summaryZh": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
-    "summaryEn": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-34-dfeb4c0a3aaf",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Context as Eisenkot says he has formed a new government in Israel",
-    "titleEn": "Context as Eisenkot says he has formed a new government in Israel",
-    "summaryZh": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
-    "summaryEn": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-35-d3b1aaddf368",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Israeli opposition leader Eisenkot forms a government. What’s next?",
-    "titleEn": "Israeli opposition leader Eisenkot forms a government. What’s next?",
-    "summaryZh": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
-    "summaryEn": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
+      "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss"
     ]
   }
 ]
