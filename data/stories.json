@@ -1,13 +1,13 @@
 [
   {
-    "id": "rss-1-d3ccf511cc7a",
+    "id": "rss-1-2c24a87895a6",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-    "titleEn": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-    "summaryZh": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-    "summaryEn": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+    "titleZh": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "titleEn": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "summaryZh": "A number of people are dead and hundreds injured, local officials say.",
+    "summaryEn": "A number of people are dead and hundreds injured, local officials say.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,60 +17,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-05d4f51dd1de",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-    "titleEn": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-    "summaryZh": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "summaryEn": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-3-5326eb9b9be6",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "India-Bangladesh water treaty set to expire with no deal in sight",
-    "titleEn": "India-Bangladesh water treaty set to expire with no deal in sight",
-    "summaryZh": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-    "summaryEn": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-4-1e1dbb174ab2",
+    "id": "rss-2-aa10e84e6671",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-    "titleEn": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-    "summaryZh": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-    "summaryEn": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+    "titleZh": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "titleEn": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "summaryZh": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+    "summaryEn": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -80,18 +38,60 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-5-53bcd3a59c94",
+    "id": "rss-3-11fa03b33c97",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "titleEn": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "summaryZh": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+    "summaryEn": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-4-e8e0c96d4ee7",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "titleEn": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "summaryZh": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "summaryEn": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-5-922dfbeb01b3",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "titleEn": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "summaryZh": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-    "summaryEn": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "titleZh": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "titleEn": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "summaryZh": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+    "summaryEn": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -101,60 +101,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-6-a9561c82b34d",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-    "titleEn": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-    "summaryZh": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold",
-    "summaryEn": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya"
-    ]
-  },
-  {
-    "id": "rss-7-4f4de3e2a89c",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-    "titleEn": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-    "summaryZh": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on th",
-    "summaryEn": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
-    ]
-  },
-  {
-    "id": "rss-8-2158e74a3a1b",
+    "id": "rss-6-910f0e427b32",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-    "titleEn": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-    "summaryZh": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to appr",
-    "summaryEn": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+    "titleZh": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+    "titleEn": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+    "summaryZh": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dom",
+    "summaryEn": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -164,18 +122,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+      "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws"
     ]
   },
   {
-    "id": "rss-9-751f442d7835",
+    "id": "rss-7-3e1f12fe6d9e",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "What to know about Israel's new government",
-    "titleEn": "What to know about Israel's new government",
-    "summaryZh": "Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic electio",
-    "summaryEn": "Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic elections in October.",
+    "titleZh": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "titleEn": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "summaryZh": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+    "summaryEn": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -185,18 +143,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+      "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
     ]
   },
   {
-    "id": "rss-10-7157e66a31c5",
+    "id": "rss-8-2acccaa578da",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-    "titleEn": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-    "summaryZh": "Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.",
-    "summaryEn": "Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.",
+    "titleZh": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+    "titleEn": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+    "summaryZh": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw a",
+    "summaryEn": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -206,11 +164,74 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys"
+      "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
     ]
   },
   {
-    "id": "rss-11-ae1b2cee06b2",
+    "id": "rss-9-8400979a9c0f",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+    "titleEn": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+    "summaryZh": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+    "summaryEn": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art"
+    ]
+  },
+  {
+    "id": "rss-10-a08c6b365a30",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Indonesia elects new vice president as authorities probe alleged plot",
+    "titleEn": "Indonesia elects new vice president as authorities probe alleged plot",
+    "summaryZh": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+    "summaryEn": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
+    ]
+  },
+  {
+    "id": "rss-11-5e01dc35112b",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+    "titleEn": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+    "summaryZh": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the",
+    "summaryEn": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agenc",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+    ]
+  },
+  {
+    "id": "rss-12-ae1b2cee06b2",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +252,7 @@
     ]
   },
   {
-    "id": "rss-12-f8f84086c2be",
+    "id": "rss-13-f8f84086c2be",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
@@ -249,27 +270,6 @@
     ],
     "sourceUrls": [
       "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
-    ]
-  },
-  {
-    "id": "rss-13-68a7a1d905b7",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-    "titleEn": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-    "summaryZh": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropol",
-    "summaryEn": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fak",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds"
     ]
   },
   {
@@ -294,28 +294,49 @@
     ]
   },
   {
-    "id": "rss-15-2fc39fcabe38",
-    "category": "science",
+    "id": "rss-15-68a7a1d905b7",
+    "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-    "titleEn": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-    "summaryZh": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-",
-    "summaryEn": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of s",
+    "titleZh": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+    "titleEn": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+    "summaryZh": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropol",
+    "summaryEn": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fak",
     "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科学健康"
+      "科技"
     ],
     "sources": [
       "The Guardian"
     ],
     "sourceUrls": [
-      "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water"
+      "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds"
     ]
   },
   {
-    "id": "rss-16-7311d3c47043",
+    "id": "rss-16-69e6e6fac260",
+    "category": "economy",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+    "titleEn": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+    "summaryZh": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+    "summaryEn": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "经济财经"
+    ],
+    "sources": [
+      "CNBC Economy"
+    ],
+    "sourceUrls": [
+      "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
+    ]
+  },
+  {
+    "id": "rss-17-7311d3c47043",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -336,7 +357,7 @@
     ]
   },
   {
-    "id": "rss-17-f94fc7fd65e6",
+    "id": "rss-18-f94fc7fd65e6",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -357,7 +378,7 @@
     ]
   },
   {
-    "id": "rss-18-7fdb3f979201",
+    "id": "rss-19-7fdb3f979201",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -378,7 +399,7 @@
     ]
   },
   {
-    "id": "rss-19-b3f94ea5d848",
+    "id": "rss-20-b3f94ea5d848",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -399,35 +420,14 @@
     ]
   },
   {
-    "id": "rss-20-2a408b34dd4b",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-    "titleEn": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-    "summaryZh": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-    "summaryEn": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
-    ]
-  },
-  {
-    "id": "rss-21-63f70c8cec8d",
+    "id": "rss-21-cc07113791c6",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "titleEn": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "summaryZh": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "summaryEn": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "titleZh": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "titleEn": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "summaryZh": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "summaryEn": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
     ]
   },
   {
-    "id": "rss-22-5da8ade56e6b",
+    "id": "rss-22-258b5fbced17",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-    "titleEn": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-    "summaryZh": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-    "summaryEn": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+    "titleZh": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "titleEn": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "summaryZh": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "summaryEn": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+      "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
     ]
   },
   {
-    "id": "rss-23-55e4423f9010",
+    "id": "rss-23-fe45f9ed3722",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Nvidia’s stock gives back its Huang bump entirely",
-    "titleEn": "Nvidia’s stock gives back its Huang bump entirely",
-    "summaryZh": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "summaryEn": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "titleZh": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "titleEn": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "summaryZh": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+    "summaryEn": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+      "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
     ]
   },
   {
-    "id": "rss-24-b4dbdc48ba87",
+    "id": "rss-24-cc1837aef6e0",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "It shouldn’t be this easy to launch an online smear campaign",
-    "titleEn": "It shouldn’t be this easy to launch an online smear campaign",
-    "summaryZh": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
-    "summaryEn": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+    "titleZh": "Threads gets its own version of Instagram’s ‘Close Friends’",
+    "titleEn": "Threads gets its own version of Instagram’s ‘Close Friends’",
+    "summaryZh": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+    "summaryEn": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
+      "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
     ]
   },
   {
-    "id": "rss-25-602f7a0beef3",
+    "id": "rss-25-cae27a30d7f7",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-    "titleEn": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-    "summaryZh": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
-    "summaryEn": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+    "titleZh": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "titleEn": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "summaryZh": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "summaryEn": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,18 +521,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
+      "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
     ]
   },
   {
-    "id": "rss-26-1c03b258bcaa",
+    "id": "rss-26-b68d43dbded9",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "The maggot makes the Malbec",
-    "titleEn": "The maggot makes the Malbec",
-    "summaryZh": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3 Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
-    "summaryEn": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3 Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
+    "titleZh": "US lawmakers block controversial White House science overhaul",
+    "titleEn": "US lawmakers block controversial White House science overhaul",
+    "summaryZh": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweepi",
+    "summaryEn": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -542,18 +542,18 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03991-3"
+      "https://www.nature.com/articles/d41586-026-04068-x"
     ]
   },
   {
-    "id": "rss-27-f64acff38c29",
+    "id": "rss-27-2a03f390df72",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "How to spot a sham scientific society — and protect your reputation",
-    "titleEn": "How to spot a sham scientific society — and protect your reputation",
-    "summaryZh": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrit",
-    "summaryEn": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.",
+    "titleZh": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "titleEn": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "summaryZh": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "summaryEn": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -563,18 +563,18 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03758-w"
+      "https://www.nature.com/articles/s41586-026-11528-x"
     ]
   },
   {
-    "id": "rss-28-441e34d42749",
+    "id": "rss-28-0ff38f60d59b",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-    "titleEn": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-    "summaryZh": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7 Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders ",
-    "summaryEn": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7 Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
+    "titleZh": "How humpback whales beat the heat in tropical waters",
+    "titleEn": "How humpback whales beat the heat in tropical waters",
+    "summaryZh": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.",
+    "summaryEn": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -584,123 +584,60 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-04034-7"
+      "https://www.nature.com/articles/d41586-026-03995-z"
     ]
   },
   {
-    "id": "rss-29-d9f68bdbc84b",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-    "titleEn": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-    "summaryZh": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8 A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
-    "summaryEn": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8 A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-04041-8"
-    ]
-  },
-  {
-    "id": "rss-30-c334351352d5",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "What’s a Nobel prize really worth?",
-    "titleEn": "What’s a Nobel prize really worth?",
-    "summaryZh": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not ",
-    "summaryEn": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03850-1"
-    ]
-  },
-  {
-    "id": "rss-31-6cbf468ee7c5",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Sections of huge medieval church are unearthed in Sudan",
-    "titleEn": "Sections of huge medieval church are unearthed in Sudan",
-    "summaryZh": "Archaeologists in Sudan have uncovered more sections of a vast medieval cathedral in Old Dongola",
-    "summaryEn": "Archaeologists in Sudan have uncovered more sections of a vast medieval cathedral in Old Dongola",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-32-c108feb52a70",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-    "titleEn": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-    "summaryZh": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?",
-    "summaryEn": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-33-78aec78a9e9e",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "In Gaza, I dream of tomatoes and baby clothes",
-    "titleEn": "In Gaza, I dream of tomatoes and baby clothes",
-    "summaryZh": "For a young woman expecting her first child, even the simplest foods have become a luxury.",
-    "summaryEn": "For a young woman expecting her first child, even the simplest foods have become a luxury.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-34-79a4d8a2003c",
+    "id": "rss-29-3d855858257e",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Russian strikes kill at least 15, target key infrastructure across Ukraine",
-    "titleEn": "Russian strikes kill at least 15, target key infrastructure across Ukraine",
-    "summaryZh": "Russia is trying to split Ukraine in two by striking key bridges that divide the country, says President Zelenskyy.",
-    "summaryEn": "Russia is trying to split Ukraine in two by striking key bridges that divide the country, says President Zelenskyy.",
+    "titleZh": "Briefing Chat: Live from the world’s biggest AI conference",
+    "titleEn": "Briefing Chat: Live from the world’s biggest AI conference",
+    "summaryZh": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future o",
+    "summaryEn": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "Nature News"
+    ],
+    "sourceUrls": [
+      "https://www.nature.com/articles/d41586-026-04071-2"
+    ]
+  },
+  {
+    "id": "rss-30-e41253e6ca7a",
+    "category": "science",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Surge in delayed grant renewals at NIH linked to political screening",
+    "titleEn": "Surge in delayed grant renewals at NIH linked to political screening",
+    "summaryZh": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as",
+    "summaryEn": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科学健康"
+    ],
+    "sources": [
+      "Nature News"
+    ],
+    "sourceUrls": [
+      "https://www.nature.com/articles/d41586-026-04062-3"
+    ]
+  },
+  {
+    "id": "rss-31-42e70008f412",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+    "titleEn": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+    "summaryZh": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.",
+    "summaryEn": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -710,18 +647,39 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-35-e3fa07a1816a",
+    "id": "rss-32-c09ac696c142",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+    "titleEn": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+    "summaryZh": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
+    "summaryEn": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-33-274af26fc8b7",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Reframing Morocco: Fatna’s Story",
-    "titleEn": "Reframing Morocco: Fatna’s Story",
-    "summaryZh": "A human rights activist brings cinema to young prisoners while confronting her own incarceration in 1970s Morocco.",
-    "summaryEn": "A human rights activist brings cinema to young prisoners while confronting her own incarceration in 1970s Morocco.",
+    "titleZh": "Mourners pay tribute to Punch the lonely monkey in Japan",
+    "titleEn": "Mourners pay tribute to Punch the lonely monkey in Japan",
+    "summaryZh": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
+    "summaryEn": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -731,7 +689,49 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/witness/2026/12/11/reframing-morocco-fatnas-story?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-34-e6f62a66d061",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+    "titleEn": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+    "summaryZh": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+    "summaryEn": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-35-98c676e096ff",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+    "titleEn": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+    "summaryZh": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
+    "summaryEn": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss"
     ]
   }
 ]
