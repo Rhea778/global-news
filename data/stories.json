@@ -1,13 +1,13 @@
 [
   {
-    "id": "rss-1-2c24a87895a6",
+    "id": "rss-1-78725055b72c",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "titleEn": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "summaryZh": "A number of people are dead and hundreds injured, local officials say.",
-    "summaryEn": "A number of people are dead and hundreds injured, local officials say.",
+    "titleZh": "Volunteers give mattresses and food to those displaced by Serbian blast",
+    "titleEn": "Volunteers give mattresses and food to those displaced by Serbian blast",
+    "summaryZh": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+    "summaryEn": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,39 +17,39 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-aa10e84e6671",
-    "category": "security",
+    "id": "rss-2-1fb88cff184e",
+    "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "titleEn": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "summaryZh": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-    "summaryEn": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+    "titleZh": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+    "titleEn": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+    "summaryZh": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+    "summaryEn": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "国际时政"
     ],
     "sources": [
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-11fa03b33c97",
+    "id": "rss-3-02ecface52ef",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "titleEn": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "summaryZh": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-    "summaryEn": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+    "titleZh": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+    "titleEn": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+    "summaryZh": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+    "summaryEn": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,60 +59,144 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-e8e0c96d4ee7",
+    "id": "rss-4-561bc33965ea",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "500 applications and no luck: A top student's battle to find a job in China",
+    "titleEn": "500 applications and no luck: A top student's battle to find a job in China",
+    "summaryZh": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+    "summaryEn": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-5-95368c3ba51d",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+    "titleEn": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+    "summaryZh": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+    "summaryEn": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-6-014e5f9c214f",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "New law bans Japanese princess from becoming empress, prompting protests",
+    "titleEn": "New law bans Japanese princess from becoming empress, prompting protests",
+    "summaryZh": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+    "summaryEn": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress"
+    ]
+  },
+  {
+    "id": "rss-7-33484c65c80a",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Massive explosion rips through Serbian sky early Saturday morning",
+    "titleEn": "Massive explosion rips through Serbian sky early Saturday morning",
+    "summaryZh": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+    "summaryEn": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+    ]
+  },
+  {
+    "id": "rss-8-df804c6694fb",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "titleEn": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "summaryZh": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-    "summaryEn": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+    "titleEn": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+    "summaryZh": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose",
+    "summaryEn": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "科技"
     ],
     "sources": [
-      "BBC News"
+      "NPR World"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+      "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
     ]
   },
   {
-    "id": "rss-5-922dfbeb01b3",
-    "category": "world",
+    "id": "rss-9-18094b0625a8",
+    "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-    "titleEn": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-    "summaryZh": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-    "summaryEn": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "titleEn": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "summaryZh": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutiona",
+    "summaryEn": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "国际时政"
+      "科技"
     ],
     "sources": [
-      "BBC News"
+      "NPR World"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+      "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
     ]
   },
   {
-    "id": "rss-6-910f0e427b32",
+    "id": "rss-10-bf9f47859960",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-    "titleEn": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-    "summaryZh": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dom",
-    "summaryEn": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors.",
+    "titleZh": "Will the UN enter the new year without a secretary-general?",
+    "titleEn": "Will the UN enter the new year without a secretary-general?",
+    "summaryZh": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are a",
+    "summaryEn": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -122,91 +206,7 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws"
-    ]
-  },
-  {
-    "id": "rss-7-3e1f12fe6d9e",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-    "titleEn": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-    "summaryZh": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
-    "summaryEn": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
-    ]
-  },
-  {
-    "id": "rss-8-2acccaa578da",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-    "titleEn": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-    "summaryZh": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw a",
-    "summaryEn": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
-    ]
-  },
-  {
-    "id": "rss-9-8400979a9c0f",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-    "titleEn": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-    "summaryZh": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
-    "summaryEn": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art"
-    ]
-  },
-  {
-    "id": "rss-10-a08c6b365a30",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Indonesia elects new vice president as authorities probe alleged plot",
-    "titleEn": "Indonesia elects new vice president as authorities probe alleged plot",
-    "summaryZh": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
-    "summaryEn": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
+      "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
     ]
   },
   {
@@ -420,14 +420,14 @@
     ]
   },
   {
-    "id": "rss-21-cc07113791c6",
+    "id": "rss-21-2314ab1e43fe",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "titleEn": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "summaryZh": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-    "summaryEn": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "titleZh": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+    "titleEn": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+    "summaryZh": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+    "summaryEn": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+      "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
     ]
   },
   {
-    "id": "rss-22-258b5fbced17",
+    "id": "rss-22-1092c7a737a3",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "titleEn": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "summaryZh": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "summaryEn": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "titleZh": "Google may have paused its work with data labeling startup Mercor",
+    "titleEn": "Google may have paused its work with data labeling startup Mercor",
+    "summaryZh": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "summaryEn": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
     ]
   },
   {
-    "id": "rss-23-fe45f9ed3722",
+    "id": "rss-23-d2c4ed9d9529",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-    "titleEn": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-    "summaryZh": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-    "summaryEn": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+    "titleZh": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "titleEn": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "summaryZh": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+    "summaryEn": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+      "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
     ]
   },
   {
-    "id": "rss-24-cc1837aef6e0",
+    "id": "rss-24-7ac214802b1f",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Threads gets its own version of Instagram’s ‘Close Friends’",
-    "titleEn": "Threads gets its own version of Instagram’s ‘Close Friends’",
-    "summaryZh": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-    "summaryEn": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+    "titleZh": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+    "titleEn": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+    "summaryZh": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+    "summaryEn": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+      "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
     ]
   },
   {
-    "id": "rss-25-cae27a30d7f7",
+    "id": "rss-25-2f46df91b6db",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "titleEn": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "summaryZh": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "summaryEn": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "titleZh": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "titleEn": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "summaryZh": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined",
+    "summaryEn": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,7 +521,7 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     ]
   },
   {
@@ -630,14 +630,56 @@
     ]
   },
   {
-    "id": "rss-31-42e70008f412",
+    "id": "rss-31-d692c7051cdd",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Teen female driver targeting Formula 1 history",
+    "titleEn": "Teen female driver targeting Formula 1 history",
+    "summaryZh": "The road to F1 starts in junior racing series, that’s where a new generation of women racers look to breakthrough.",
+    "summaryEn": "The road to F1 starts in junior racing series, that’s where a new generation of women racers look to breakthrough.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-32-9b785661ea61",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "US’s Vance tells CEOs that ‘era of globalism is over’",
+    "titleEn": "US’s Vance tells CEOs that ‘era of globalism is over’",
+    "summaryZh": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
+    "summaryEn": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-33-acf5e59b6678",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
-    "titleEn": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
-    "summaryZh": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.",
-    "summaryEn": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.",
+    "titleZh": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+    "titleEn": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+    "summaryZh": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
+    "summaryEn": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,39 +689,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-c09ac696c142",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-    "titleEn": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-    "summaryZh": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
-    "summaryEn": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-33-274af26fc8b7",
+    "id": "rss-34-fe207e5cdc24",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Mourners pay tribute to Punch the lonely monkey in Japan",
-    "titleEn": "Mourners pay tribute to Punch the lonely monkey in Japan",
-    "summaryZh": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
-    "summaryEn": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
+    "titleZh": "2026: The year in pictures",
+    "titleEn": "2026: The year in pictures",
+    "summaryZh": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
+    "summaryEn": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -689,18 +710,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss"
+      "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-e6f62a66d061",
+    "id": "rss-35-9ee3bac18334",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-    "titleEn": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-    "summaryZh": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
-    "summaryEn": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+    "titleZh": "Escaped tiger captured in India after eight-day search",
+    "titleEn": "Escaped tiger captured in India after eight-day search",
+    "summaryZh": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
+    "summaryEn": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -710,28 +731,7 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-35-98c676e096ff",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-    "titleEn": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-    "summaryZh": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
-    "summaryEn": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss"
     ]
   }
 ]
