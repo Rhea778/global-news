@@ -1,13 +1,13 @@
 [
   {
-    "id": "rss-1-78725055b72c",
+    "id": "rss-1-77774f89e0a1",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Volunteers give mattresses and food to those displaced by Serbian blast",
-    "titleEn": "Volunteers give mattresses and food to those displaced by Serbian blast",
-    "summaryZh": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
-    "summaryEn": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+    "titleZh": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "titleEn": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "summaryZh": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+    "summaryEn": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,18 +17,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-1fb88cff184e",
+    "id": "rss-2-48fc7bf0d334",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-    "titleEn": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-    "summaryZh": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-    "summaryEn": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+    "titleZh": "Burnham will call out Putin if he joins G20 via video",
+    "titleEn": "Burnham will call out Putin if he joins G20 via video",
+    "summaryZh": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+    "summaryEn": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,18 +38,39 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-02ecface52ef",
+    "id": "rss-3-e32c28cd3e54",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Race to find survivors as dozens feared trapped in India coal mine",
+    "titleEn": "Race to find survivors as dozens feared trapped in India coal mine",
+    "summaryZh": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+    "summaryEn": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-4-c75d2a49c951",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-    "titleEn": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-    "summaryZh": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-    "summaryEn": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+    "titleZh": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+    "titleEn": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+    "summaryZh": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+    "summaryEn": "Violence has also raised concerns ahead of the January 2027 presidential election.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,18 +80,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-561bc33965ea",
+    "id": "rss-5-cb82f0e65c04",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "500 applications and no luck: A top student's battle to find a job in China",
-    "titleEn": "500 applications and no luck: A top student's battle to find a job in China",
-    "summaryZh": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-    "summaryEn": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+    "titleZh": "Trump to host new Israeli PM in Florida next week",
+    "titleEn": "Trump to host new Israeli PM in Florida next week",
+    "summaryZh": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+    "summaryEn": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -80,39 +101,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-5-95368c3ba51d",
+    "id": "rss-6-fe7ab2cb5c18",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-    "titleEn": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-    "summaryZh": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-    "summaryEn": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-6-014e5f9c214f",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "New law bans Japanese princess from becoming empress, prompting protests",
-    "titleEn": "New law bans Japanese princess from becoming empress, prompting protests",
-    "summaryZh": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
-    "summaryEn": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+    "titleZh": "Palestinian human rights lawyer discusses Israel's new government",
+    "titleEn": "Palestinian human rights lawyer discusses Israel's new government",
+    "summaryZh": "Leila Fadel speaks with Palestinian human rights attorney Diana Butto about the new Israeli government, the role of the Arab parties and its plans for Gaza.",
+    "summaryEn": "Leila Fadel speaks with Palestinian human rights attorney Diana Butto about the new Israeli government, the role of the Arab parties and its plans for Gaza.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -122,18 +122,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress"
+      "https://www.npr.org/2026/12/14/nx-s1-6074590/palestinian-human-rights-lawyer-discusses-israels-new-government"
     ]
   },
   {
-    "id": "rss-7-33484c65c80a",
+    "id": "rss-7-4d996ac43586",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Massive explosion rips through Serbian sky early Saturday morning",
-    "titleEn": "Massive explosion rips through Serbian sky early Saturday morning",
-    "summaryZh": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
-    "summaryEn": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+    "titleZh": "Trump to meet Israel's Prime Minister Gadi Eisenkot",
+    "titleEn": "Trump to meet Israel's Prime Minister Gadi Eisenkot",
+    "summaryZh": "Israeli Prime Minister Gadi Eisenkot will travel to Mar-a-Lago next week to meet with President Trump.",
+    "summaryEn": "Israeli Prime Minister Gadi Eisenkot will travel to Mar-a-Lago next week to meet with President Trump.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -143,60 +143,39 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+      "https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot"
     ]
   },
   {
-    "id": "rss-8-df804c6694fb",
-    "category": "tech",
+    "id": "rss-8-44e54b4012e8",
+    "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
-    "titleEn": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
-    "summaryZh": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose",
-    "summaryEn": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
+    "titleZh": "Former chief economist on key issues at the G20 summit",
+    "titleEn": "Former chief economist on key issues at the G20 summit",
+    "summaryZh": "NPR's Michel Martin speaks to Heidi Crebo-Rediker of the Council on Foreign Relations about the G20 economic summit that President Trump hosts this week at his Miami golf course.",
+    "summaryEn": "NPR's Michel Martin speaks to Heidi Crebo-Rediker of the Council on Foreign Relations about the G20 economic summit that President Trump hosts this week at his Miami golf course.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "经济财经"
     ],
     "sources": [
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
+      "https://www.npr.org/2026/12/14/nx-s1-6073173/former-chief-economist-on-key-issues-at-the-g20-summit"
     ]
   },
   {
-    "id": "rss-9-18094b0625a8",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-    "titleEn": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-    "summaryZh": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutiona",
-    "summaryEn": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
-    ]
-  },
-  {
-    "id": "rss-10-bf9f47859960",
+    "id": "rss-9-c193f942c6a5",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Will the UN enter the new year without a secretary-general?",
-    "titleEn": "Will the UN enter the new year without a secretary-general?",
-    "summaryZh": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are a",
-    "summaryEn": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days",
+    "titleZh": "Trump to host G20 global summit in Doral",
+    "titleEn": "Trump to host G20 global summit in Doral",
+    "summaryZh": "President Trump is set to host the G20 global gathering at his Doral resort, where he will also meet for the fourth and final time this year with Chinese leader Xi Jinping {shee je",
+    "summaryEn": "President Trump is set to host the G20 global gathering at his Doral resort, where he will also meet for the fourth and final time this year with Chinese leader Xi Jinping {shee jeen peeng}.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -206,11 +185,74 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
+      "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-to-host-g20-global-summit-in-doral"
     ]
   },
   {
-    "id": "rss-11-5e01dc35112b",
+    "id": "rss-10-b0b0a72147b6",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+    "titleEn": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+    "summaryZh": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing tem",
+    "summaryEn": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    ]
+  },
+  {
+    "id": "rss-11-9a4f97b986fa",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+    "titleEn": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+    "summaryZh": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and",
+    "summaryEn": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study p",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services"
+    ]
+  },
+  {
+    "id": "rss-12-63a335b33e07",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+    "titleEn": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+    "summaryZh": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf ",
+    "summaryEn": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told"
+    ]
+  },
+  {
+    "id": "rss-13-5e01dc35112b",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +273,7 @@
     ]
   },
   {
-    "id": "rss-12-ae1b2cee06b2",
+    "id": "rss-14-ae1b2cee06b2",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -252,7 +294,7 @@
     ]
   },
   {
-    "id": "rss-13-f8f84086c2be",
+    "id": "rss-15-f8f84086c2be",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
@@ -273,49 +315,28 @@
     ]
   },
   {
-    "id": "rss-14-f82d11ed344a",
-    "category": "world",
+    "id": "rss-16-44f9771d88ec",
+    "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-    "titleEn": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-    "summaryZh": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered ",
-    "summaryEn": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Fed's Warsh may not be able to avoid the Cook case much longer",
+    "titleEn": "Fed's Warsh may not be able to avoid the Cook case much longer",
+    "summaryZh": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+    "summaryEn": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "国际时政"
+      "冲突与安全"
     ],
     "sources": [
-      "The Guardian"
+      "CNBC Economy"
     ],
     "sourceUrls": [
-      "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+      "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
     ]
   },
   {
-    "id": "rss-15-68a7a1d905b7",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-    "titleEn": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-    "summaryZh": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropol",
-    "summaryEn": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fak",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds"
-    ]
-  },
-  {
-    "id": "rss-16-69e6e6fac260",
+    "id": "rss-17-69e6e6fac260",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -336,7 +357,7 @@
     ]
   },
   {
-    "id": "rss-17-7311d3c47043",
+    "id": "rss-18-7311d3c47043",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -357,7 +378,7 @@
     ]
   },
   {
-    "id": "rss-18-f94fc7fd65e6",
+    "id": "rss-19-f94fc7fd65e6",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -378,7 +399,7 @@
     ]
   },
   {
-    "id": "rss-19-7fdb3f979201",
+    "id": "rss-20-7fdb3f979201",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -399,35 +420,14 @@
     ]
   },
   {
-    "id": "rss-20-b3f94ea5d848",
+    "id": "rss-21-8f5741f38e62",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-    "titleEn": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-    "summaryZh": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-    "summaryEn": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
-    ]
-  },
-  {
-    "id": "rss-21-2314ab1e43fe",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-    "titleEn": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-    "summaryZh": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-    "summaryEn": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+    "titleZh": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "titleEn": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "summaryZh": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "summaryEn": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+      "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
     ]
   },
   {
-    "id": "rss-22-1092c7a737a3",
+    "id": "rss-22-2dd85e8c219c",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Google may have paused its work with data labeling startup Mercor",
-    "titleEn": "Google may have paused its work with data labeling startup Mercor",
-    "summaryZh": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-    "summaryEn": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "titleZh": "The best apps to make new friends right now",
+    "titleEn": "The best apps to make new friends right now",
+    "summaryZh": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+    "summaryEn": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
     ]
   },
   {
-    "id": "rss-23-d2c4ed9d9529",
+    "id": "rss-23-602f3ea3b04b",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Done obsessing over Spotify Wrapped? Meet the copycats",
-    "titleEn": "Done obsessing over Spotify Wrapped? Meet the copycats",
-    "summaryZh": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-    "summaryEn": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+    "titleZh": "Claude users’ biggest request is AI safety",
+    "titleEn": "Claude users’ biggest request is AI safety",
+    "summaryZh": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "summaryEn": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+      "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     ]
   },
   {
-    "id": "rss-24-7ac214802b1f",
+    "id": "rss-24-a53e858f3d34",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-    "titleEn": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-    "summaryZh": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-    "summaryEn": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+    "titleZh": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "titleEn": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "summaryZh": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+    "summaryEn": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+      "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
     ]
   },
   {
-    "id": "rss-25-2f46df91b6db",
+    "id": "rss-25-2d9a66113ad6",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "titleEn": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "summaryZh": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined",
-    "summaryEn": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "titleZh": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+    "titleEn": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+    "summaryZh": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "summaryEn": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,7 +521,7 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
     ]
   },
   {
@@ -630,14 +630,35 @@
     ]
   },
   {
-    "id": "rss-31-d692c7051cdd",
+    "id": "rss-31-5bdf6aa887fc",
+    "category": "economy",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+    "titleEn": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+    "summaryZh": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
+    "summaryEn": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "经济财经"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-32-a03ac84dd5e3",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Teen female driver targeting Formula 1 history",
-    "titleEn": "Teen female driver targeting Formula 1 history",
-    "summaryZh": "The road to F1 starts in junior racing series, that’s where a new generation of women racers look to breakthrough.",
-    "summaryEn": "The road to F1 starts in junior racing series, that’s where a new generation of women racers look to breakthrough.",
+    "titleZh": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+    "titleEn": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+    "summaryZh": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
+    "summaryEn": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,39 +668,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss"
+      "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-9b785661ea61",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "US’s Vance tells CEOs that ‘era of globalism is over’",
-    "titleEn": "US’s Vance tells CEOs that ‘era of globalism is over’",
-    "summaryZh": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
-    "summaryEn": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-33-acf5e59b6678",
+    "id": "rss-33-807a9faf64c4",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-    "titleEn": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-    "summaryZh": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
-    "summaryEn": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
+    "titleZh": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+    "titleEn": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+    "summaryZh": "Iran’s IRGC said it launched drones and missiles at a US communications control centre at Kuwait’s Ali al Salem air base",
+    "summaryEn": "Iran’s IRGC said it launched drones and missiles at a US communications control centre at Kuwait’s Ali al Salem air base",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -689,18 +689,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-fe207e5cdc24",
+    "id": "rss-34-7138daeb69b5",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "2026: The year in pictures",
-    "titleEn": "2026: The year in pictures",
-    "summaryZh": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
-    "summaryEn": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
+    "titleZh": "Serbia bolsters security at military facilities following deadly blast",
+    "titleEn": "Serbia bolsters security at military facilities following deadly blast",
+    "summaryZh": "Officials are investigating what caused the explosion at an arms factory and have not ruled out sabotage.",
+    "summaryEn": "Officials are investigating what caused the explosion at an arms factory and have not ruled out sabotage.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -710,18 +710,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-35-9ee3bac18334",
+    "id": "rss-35-42247f339c34",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Escaped tiger captured in India after eight-day search",
-    "titleEn": "Escaped tiger captured in India after eight-day search",
-    "summaryZh": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
-    "summaryEn": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
+    "titleZh": "US Measles outbreak hits Amish community",
+    "titleEn": "US Measles outbreak hits Amish community",
+    "summaryZh": "US Measles outbreak hits Amish community",
+    "summaryEn": "US Measles outbreak hits Amish community",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -731,7 +731,7 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss"
     ]
   }
 ]
