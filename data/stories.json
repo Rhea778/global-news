@@ -1,34 +1,13 @@
 [
   {
-    "id": "rss-1-3269d483cc7c",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-    "titleEn": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-    "summaryZh": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-    "summaryEn": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-2-3694c72bbd35",
+    "id": "rss-1-ebfee5e362f4",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "What's at stake as Trump and Xi meet for the fourth time this year?",
-    "titleEn": "What's at stake as Trump and Xi meet for the fourth time this year?",
-    "summaryZh": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-    "summaryEn": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+    "titleZh": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "titleEn": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "summaryZh": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+    "summaryEn": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,7 +17,28 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-2-18242001953d",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "G20 exposes rifts between Trump and allies on Russia",
+    "titleEn": "G20 exposes rifts between Trump and allies on Russia",
+    "summaryZh": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+    "summaryEn": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
@@ -63,14 +63,14 @@
     ]
   },
   {
-    "id": "rss-4-7523eea84047",
+    "id": "rss-4-5071823acf5e",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Hope and anguish as Indian miners remain trapped since Sunday",
-    "titleEn": "Hope and anguish as Indian miners remain trapped since Sunday",
-    "summaryZh": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-    "summaryEn": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+    "titleZh": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "titleEn": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "summaryZh": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+    "summaryEn": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -80,18 +80,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-5-0c1d0392e02f",
+    "id": "rss-5-e0e525b01b79",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Tesla's self-driving system approved for whole of EU",
-    "titleEn": "Tesla's self-driving system approved for whole of EU",
-    "summaryZh": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-    "summaryEn": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+    "titleZh": "AfD premier plans office to organise 'remigration' from eastern German state",
+    "titleEn": "AfD premier plans office to organise 'remigration' from eastern German state",
+    "summaryZh": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+    "summaryEn": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -101,60 +101,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-6-e07c772581c8",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Rescuers in India race to reach dozens trapped underground after mine blast",
-    "titleEn": "Rescuers in India race to reach dozens trapped underground after mine blast",
-    "summaryZh": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
-    "summaryEn": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
-    ]
-  },
-  {
-    "id": "rss-7-7f14d9313177",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-    "titleEn": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-    "summaryZh": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal at",
-    "summaryEn": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai"
-    ]
-  },
-  {
-    "id": "rss-8-686b78989e6e",
+    "id": "rss-6-ca79cdbe8d37",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-    "titleEn": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-    "summaryZh": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export ",
-    "summaryEn": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+    "titleZh": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
+    "titleEn": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
+    "summaryZh": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
+    "summaryEn": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -164,18 +122,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+      "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark"
     ]
   },
   {
-    "id": "rss-9-7b6653956915",
+    "id": "rss-7-1888361baa9f",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-    "titleEn": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-    "summaryZh": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting i",
-    "summaryEn": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+    "titleZh": "Ukraine and Russia swap prisoners ahead of ceasefire",
+    "titleEn": "Ukraine and Russia swap prisoners ahead of ceasefire",
+    "summaryZh": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire. 500 Ukrainians have already been returned.",
+    "summaryEn": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire. 500 Ukrainians have already been returned.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -185,28 +143,70 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+      "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire"
     ]
   },
   {
-    "id": "rss-10-0cfd43fe4599",
-    "category": "security",
+    "id": "rss-8-87dee9f49b1e",
+    "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-    "titleEn": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-    "summaryZh": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the d",
-    "summaryEn": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of ",
+    "titleZh": "Takeaways from Trump-Xi meeting at G20",
+    "titleEn": "Takeaways from Trump-Xi meeting at G20",
+    "summaryZh": "NPR's Steve Inskeep speaks with Nicholas Burns, former U.S. ambassador to China, about President Trump's meeting with Chinese leader Xi Jinping on the sidelines of the G20 summit i",
+    "summaryEn": "NPR's Steve Inskeep speaks with Nicholas Burns, former U.S. ambassador to China, about President Trump's meeting with Chinese leader Xi Jinping on the sidelines of the G20 summit in Florida.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "国际时政"
     ],
     "sources": [
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
+      "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20"
+    ]
+  },
+  {
+    "id": "rss-9-c3f651c44a55",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Trump-hosted G20 summit wraps up",
+    "titleEn": "Trump-hosted G20 summit wraps up",
+    "summaryZh": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi.",
+    "summaryEn": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up"
+    ]
+  },
+  {
+    "id": "rss-10-f5f827b7432d",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+    "titleEn": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+    "summaryZh": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old",
+    "summaryEn": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
     ]
   },
   {
@@ -315,7 +315,28 @@
     ]
   },
   {
-    "id": "rss-16-a73e9dcf4d09",
+    "id": "rss-16-eccc5a89196c",
+    "category": "economy",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+    "titleEn": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+    "summaryZh": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+    "summaryEn": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "经济财经"
+    ],
+    "sources": [
+      "CNBC Economy"
+    ],
+    "sourceUrls": [
+      "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+    ]
+  },
+  {
+    "id": "rss-17-a73e9dcf4d09",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -336,7 +357,7 @@
     ]
   },
   {
-    "id": "rss-17-52bc2d807eaf",
+    "id": "rss-18-52bc2d807eaf",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -357,7 +378,7 @@
     ]
   },
   {
-    "id": "rss-18-1ed709d99d9d",
+    "id": "rss-19-1ed709d99d9d",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -378,7 +399,7 @@
     ]
   },
   {
-    "id": "rss-19-76dedf64235f",
+    "id": "rss-20-76dedf64235f",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -399,35 +420,14 @@
     ]
   },
   {
-    "id": "rss-20-ce9a9e669747",
+    "id": "rss-21-da576ab3b4e7",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-    "titleEn": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-    "summaryZh": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
-    "summaryEn": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
-    ]
-  },
-  {
-    "id": "rss-21-809a3077f821",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Nvidia reportedly pauses AI chip shipments to China",
-    "titleEn": "Nvidia reportedly pauses AI chip shipments to China",
-    "summaryZh": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-    "summaryEn": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+    "titleZh": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+    "titleEn": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+    "summaryZh": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+    "summaryEn": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
     ]
   },
   {
-    "id": "rss-22-2d447ee80d64",
+    "id": "rss-22-bdbf3bef2122",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-    "titleEn": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-    "summaryZh": "The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.",
-    "summaryEn": "The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.",
+    "titleZh": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "titleEn": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "summaryZh": "Muse app will be available only on iOS in India at launch",
+    "summaryEn": "Muse app will be available only on iOS in India at launch",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,39 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
+      "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
     ]
   },
   {
-    "id": "rss-23-f680211e8f16",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "MetLife confirms data breach after November cyberattack",
-    "titleEn": "MetLife confirms data breach after November cyberattack",
-    "summaryZh": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
-    "summaryEn": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
-    ]
-  },
-  {
-    "id": "rss-24-f95f531be0eb",
+    "id": "rss-23-b258456c2442",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "titleEn": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "summaryZh": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-    "summaryEn": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "titleZh": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+    "titleEn": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+    "summaryZh": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+    "summaryEn": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+      "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     ]
   },
   {
-    "id": "rss-25-3d0dfa0d47c3",
+    "id": "rss-24-4f464c6360f1",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "titleEn": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "summaryZh": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-    "summaryEn": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "titleZh": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+    "titleEn": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+    "summaryZh": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+    "summaryEn": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,7 +500,28 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+      "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
+    ]
+  },
+  {
+    "id": "rss-25-244b9197c2f1",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "titleEn": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "summaryZh": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "summaryEn": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
     ]
   },
   {
@@ -630,14 +630,14 @@
     ]
   },
   {
-    "id": "rss-31-25716db725db",
+    "id": "rss-31-9cc7843ce041",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
-    "titleEn": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
-    "summaryZh": "Civil rights group forced to shut down in Florida after 'terrorism' designation, impact may not be limited to Muslims.",
-    "summaryEn": "Civil rights group forced to shut down in Florida after 'terrorism' designation, impact may not be limited to Muslims.",
+    "titleZh": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+    "titleEn": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+    "summaryZh": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
+    "summaryEn": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,18 +647,39 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-bca488539694",
+    "id": "rss-32-1bdeff9c0e9a",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Mapping the growing threats facing mosques across the US",
+    "titleEn": "Mapping the growing threats facing mosques across the US",
+    "summaryZh": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+    "summaryEn": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-33-73aac6a6b35e",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Woman and child narrowly escape oncoming train in Australia",
-    "titleEn": "Woman and child narrowly escape oncoming train in Australia",
-    "summaryZh": "A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.",
-    "summaryEn": "A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.",
+    "titleZh": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+    "titleEn": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+    "summaryZh": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+    "summaryEn": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,18 +689,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-33-e368cdf1f2f5",
+    "id": "rss-34-c5ff2c457b68",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Israeli FM tells EU settler violence should be stopped",
-    "titleEn": "Israeli FM tells EU settler violence should be stopped",
-    "summaryZh": "Israel’s foreign minister said that the outgoing government “did not do enough to eradicate” settler violence.",
-    "summaryEn": "Israel’s foreign minister said that the outgoing government “did not do enough to eradicate” settler violence.",
+    "titleZh": "Genocide is Israel’s crime, not Netanyahu’s alone",
+    "titleEn": "Genocide is Israel’s crime, not Netanyahu’s alone",
+    "summaryZh": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+    "summaryEn": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -689,49 +710,28 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss"
+      "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-872fb9f54ce1",
-    "category": "security",
+    "id": "rss-35-564b4038b7b2",
+    "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Gaza’s conjoined newborn twins need urgent evacuation",
-    "titleEn": "Gaza’s conjoined newborn twins need urgent evacuation",
-    "summaryZh": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
-    "summaryEn": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
+    "titleZh": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+    "titleEn": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+    "summaryZh": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
+    "summaryEn": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "科技"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-35-25fa2994a97a",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "When does a hate crime become terrorism?",
-    "titleEn": "When does a hate crime become terrorism?",
-    "summaryZh": "After the deadly Milwaukee shooting, how does the US distinguish hate crimes from terrorism, and why does it matter?",
-    "summaryEn": "After the deadly Milwaukee shooting, how does the US distinguish hate crimes from terrorism, and why does it matter?",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss"
     ]
   }
 ]
