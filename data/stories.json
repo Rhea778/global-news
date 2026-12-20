@@ -1,34 +1,34 @@
 [
   {
-    "id": "rss-1-4b35dddc92d3",
-    "category": "science",
+    "id": "rss-1-19d5fb45d90c",
+    "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "titleEn": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "summaryZh": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "summaryEn": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "titleZh": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "titleEn": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summaryZh": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "summaryEn": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科学健康"
+      "冲突与安全"
     ],
     "sources": [
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-c063edf98118",
+    "id": "rss-2-bf895e4f045a",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "titleEn": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "summaryZh": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-    "summaryEn": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+    "titleZh": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "titleEn": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "summaryZh": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "summaryEn": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,18 +38,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-a23ede57b57a",
+    "id": "rss-3-099878422194",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "titleEn": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "summaryZh": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "summaryEn": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "titleZh": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "titleEn": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summaryZh": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "summaryEn": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,53 +59,95 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-9b3776562e3e",
-    "category": "tech",
+    "id": "rss-4-e38d62729d66",
+    "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "titleEn": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "summaryZh": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-    "summaryEn": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "titleZh": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    "titleEn": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    "summaryZh": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+    "summaryEn": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "国际时政"
     ],
     "sources": [
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-5-9d3aae27a893",
-    "category": "tech",
+    "id": "rss-5-309b41b52f86",
+    "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    "titleEn": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    "summaryZh": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-    "summaryEn": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+    "titleZh": "US says thousands of Somali refugees could be deported",
+    "titleEn": "US says thousands of Somali refugees could be deported",
+    "summaryZh": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+    "summaryEn": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "国际时政"
     ],
     "sources": [
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-6-9358f3df794c",
+    "id": "rss-6-400c5bc88330",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Rare reporting from inside Sudan's Darfur region amid civil war",
+    "titleEn": "Rare reporting from inside Sudan's Darfur region amid civil war",
+    "summaryZh": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+    "summaryEn": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war"
+    ]
+  },
+  {
+    "id": "rss-7-441bd2091eb0",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "As in-laws take their property, these widows have no time to mourn",
+    "titleEn": "As in-laws take their property, these widows have no time to mourn",
+    "summaryZh": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess",
+    "summaryEn": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+    ]
+  },
+  {
+    "id": "rss-8-9358f3df794c",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -126,7 +168,7 @@
     ]
   },
   {
-    "id": "rss-7-917a8d243bb9",
+    "id": "rss-9-917a8d243bb9",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -147,12 +189,12 @@
     ]
   },
   {
-    "id": "rss-8-565c5b81ebc3",
+    "id": "rss-10-565c5b81ebc3",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-    "titleEn": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+    "titleZh": "Data centers are booming in Brazil. A climate fight is brewing",
+    "titleEn": "Data centers are booming in Brazil. A climate fight is brewing",
     "summaryZh": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could dra",
     "summaryEn": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
@@ -165,48 +207,6 @@
     ],
     "sourceUrls": [
       "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
-    ]
-  },
-  {
-    "id": "rss-9-4bf5c4b516f2",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
-    "titleEn": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
-    "summaryZh": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
-    "summaryEn": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account"
-    ]
-  },
-  {
-    "id": "rss-10-2b873a4d21cc",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Britain's prime minister proposes abolishing the unelected House of Lords",
-    "titleEn": "Britain's prime minister proposes abolishing the unelected House of Lords",
-    "summaryZh": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-    "summaryEn": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
     ]
   },
   {
@@ -420,14 +420,14 @@
     ]
   },
   {
-    "id": "rss-21-2cdcfbd5f187",
+    "id": "rss-21-bf7e826993dd",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "titleEn": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "summaryZh": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "summaryEn": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "titleZh": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "titleEn": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "summaryZh": "NYC passed a separate ban on December 12.",
+    "summaryEn": "NYC passed a separate ban on December 12.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
     ]
   },
   {
-    "id": "rss-22-45481d8b15ab",
+    "id": "rss-22-ec58ed4a7e9c",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-    "titleEn": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-    "summaryZh": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-    "summaryEn": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+    "titleZh": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "titleEn": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summaryZh": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrat",
+    "summaryEn": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+      "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
     ]
   },
   {
-    "id": "rss-23-0c9d9d2aa4c8",
+    "id": "rss-23-a064e7997338",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "titleEn": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "summaryZh": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "summaryEn": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "titleZh": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "titleEn": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summaryZh": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "summaryEn": "Anthropic said, \"We expect this approach to be unpopular.\"",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     ]
   },
   {
-    "id": "rss-24-d62a01499d2c",
+    "id": "rss-24-ff3b62ea322d",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "titleEn": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "summaryZh": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasin",
-    "summaryEn": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "titleZh": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+    "titleEn": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+    "summaryZh": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "summaryEn": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+      "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
     ]
   },
   {
-    "id": "rss-25-ff226f55783b",
+    "id": "rss-25-b0ef875cf3d2",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-    "titleEn": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-    "summaryZh": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-    "summaryEn": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+    "titleZh": "The best gadgets to make traveling easier this holiday season",
+    "titleEn": "The best gadgets to make traveling easier this holiday season",
+    "summaryZh": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and conveni",
+    "summaryEn": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,11 +521,32 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
+      "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"
     ]
   },
   {
-    "id": "rss-26-b44c4b21f10e",
+    "id": "rss-26-f31ab281f505",
+    "category": "science",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "100 Years of Attenborough: a festive song by Nature",
+    "titleEn": "100 Years of Attenborough: a festive song by Nature",
+    "summaryZh": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that h",
+    "summaryEn": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科学健康"
+    ],
+    "sources": [
+      "Nature News"
+    ],
+    "sourceUrls": [
+      "https://www.nature.com/articles/d41586-026-04164-y"
+    ]
+  },
+  {
+    "id": "rss-27-b44c4b21f10e",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
@@ -546,7 +567,7 @@
     ]
   },
   {
-    "id": "rss-27-845532c7a8b9",
+    "id": "rss-28-845532c7a8b9",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
@@ -567,7 +588,7 @@
     ]
   },
   {
-    "id": "rss-28-5ca8385cf026",
+    "id": "rss-29-5ca8385cf026",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
@@ -588,7 +609,7 @@
     ]
   },
   {
-    "id": "rss-29-52e397bbcb06",
+    "id": "rss-30-52e397bbcb06",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -609,35 +630,56 @@
     ]
   },
   {
-    "id": "rss-30-211c12f0782f",
-    "category": "science",
+    "id": "rss-31-0730e3cb5d33",
+    "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
-    "titleEn": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
-    "summaryZh": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migr",
-    "summaryEn": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Anti-govt protests erupt in Israel",
+    "titleEn": "Anti-govt protests erupt in Israel",
+    "summaryZh": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+    "summaryEn": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科学健康"
+      "冲突与安全"
     ],
     "sources": [
-      "Nature News"
+      "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-04162-0"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-31-8f922c9706e3",
+    "id": "rss-32-6f60e5742801",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+    "titleEn": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+    "summaryZh": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+    "summaryEn": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-33-c93ace895523",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-    "titleEn": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-    "summaryZh": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-    "summaryEn": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+    "titleZh": "Why has Nigeria’s national power grid crashed again?",
+    "titleEn": "Why has Nigeria’s national power grid crashed again?",
+    "summaryZh": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+    "summaryEn": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,39 +689,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss"
+      "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-7cf8e045a6bc",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-    "titleEn": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-    "summaryZh": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
-    "summaryEn": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-33-58c32d1bb870",
+    "id": "rss-34-358158ca0366",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-    "titleEn": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-    "summaryZh": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
-    "summaryEn": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+    "titleZh": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+    "titleEn": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+    "summaryZh": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+    "summaryEn": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -689,49 +710,28 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-aee4fdf4dce9",
-    "category": "security",
+    "id": "rss-35-0a44da014c10",
+    "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Canada’s commitment to international law stops at Palestine",
-    "titleEn": "Canada’s commitment to international law stops at Palestine",
-    "summaryZh": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
-    "summaryEn": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+    "titleZh": "Iran claims the US is arming dissidents. Is it true?",
+    "titleEn": "Iran claims the US is arming dissidents. Is it true?",
+    "summaryZh": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+    "summaryEn": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "科技"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-35-7f66b8e515fb",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-    "titleEn": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-    "summaryZh": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
-    "summaryEn": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss"
     ]
   }
 ]
