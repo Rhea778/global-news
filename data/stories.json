@@ -1,34 +1,13 @@
 [
   {
-    "id": "rss-1-19d5fb45d90c",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "titleEn": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "summaryZh": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-    "summaryEn": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-2-bf895e4f045a",
+    "id": "rss-1-0f99f101285d",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "titleEn": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "summaryZh": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-    "summaryEn": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "titleZh": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "titleEn": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "summaryZh": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "summaryEn": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,18 +17,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-099878422194",
+    "id": "rss-2-daffa6237b6b",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "titleEn": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "summaryZh": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-    "summaryEn": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "titleZh": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "titleEn": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "summaryZh": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "summaryEn": "Services across the bridge have been suspended as officials inspect the structure for damage.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,18 +38,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-e38d62729d66",
+    "id": "rss-3-e50a62df7837",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-    "titleEn": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-    "summaryZh": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-    "summaryEn": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+    "titleZh": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+    "titleEn": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+    "summaryZh": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "summaryEn": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -80,18 +59,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-5-309b41b52f86",
+    "id": "rss-4-bf4e51de5e42",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "US says thousands of Somali refugees could be deported",
-    "titleEn": "US says thousands of Somali refugees could be deported",
-    "summaryZh": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-    "summaryEn": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+    "titleZh": "Serbia seeks international help to investigate factory explosion",
+    "titleEn": "Serbia seeks international help to investigate factory explosion",
+    "summaryZh": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "summaryEn": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -101,11 +80,116 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-6-400c5bc88330",
+    "id": "rss-5-300b5b98c334",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Maldives says it has documents showing historic claim to Chagos Islands",
+    "titleEn": "Maldives says it has documents showing historic claim to Chagos Islands",
+    "summaryZh": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+    "summaryEn": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-6-132dbe06e456",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+    "titleEn": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+    "summaryZh": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid ramp",
+    "summaryEn": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+    ]
+  },
+  {
+    "id": "rss-7-77f7a126462e",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "titleEn": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "summaryZh": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+    "summaryEn": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+    ]
+  },
+  {
+    "id": "rss-8-0831dc0313aa",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "titleEn": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "summaryZh": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two ",
+    "summaryEn": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+    ]
+  },
+  {
+    "id": "rss-9-ec3061e47405",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "titleEn": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "summaryZh": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took offi",
+    "summaryEn": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest vio",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+    ]
+  },
+  {
+    "id": "rss-10-400c5bc88330",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
@@ -126,91 +210,28 @@
     ]
   },
   {
-    "id": "rss-7-441bd2091eb0",
+    "id": "rss-11-334380b7d76d",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "As in-laws take their property, these widows have no time to mourn",
-    "titleEn": "As in-laws take their property, these widows have no time to mourn",
-    "summaryZh": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess",
-    "summaryEn": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+    "titleEn": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+    "summaryZh": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elep",
+    "summaryEn": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek ",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "国际时政"
     ],
     "sources": [
-      "NPR World"
+      "The Guardian"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+      "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
     ]
   },
   {
-    "id": "rss-8-9358f3df794c",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-    "titleEn": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-    "summaryZh": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious obj",
-    "summaryEn": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
-    ]
-  },
-  {
-    "id": "rss-9-917a8d243bb9",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
-    "titleEn": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
-    "summaryZh": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralis",
-    "summaryEn": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
-    ]
-  },
-  {
-    "id": "rss-10-565c5b81ebc3",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Data centers are booming in Brazil. A climate fight is brewing",
-    "titleEn": "Data centers are booming in Brazil. A climate fight is brewing",
-    "summaryZh": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could dra",
-    "summaryEn": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
-    ]
-  },
-  {
-    "id": "rss-11-5e68c4bcf657",
+    "id": "rss-12-5e68c4bcf657",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +252,7 @@
     ]
   },
   {
-    "id": "rss-12-d8dcf0a7e0e2",
+    "id": "rss-13-d8dcf0a7e0e2",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -252,7 +273,7 @@
     ]
   },
   {
-    "id": "rss-13-a0e6770ea85f",
+    "id": "rss-14-a0e6770ea85f",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -273,7 +294,7 @@
     ]
   },
   {
-    "id": "rss-14-9c5d8e62c09c",
+    "id": "rss-15-9c5d8e62c09c",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
@@ -291,27 +312,6 @@
     ],
     "sourceUrls": [
       "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
-    ]
-  },
-  {
-    "id": "rss-15-b4ea1732909a",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-    "titleEn": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-    "summaryZh": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared sudd",
-    "summaryEn": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
     ]
   },
   {
@@ -420,14 +420,14 @@
     ]
   },
   {
-    "id": "rss-21-bf7e826993dd",
+    "id": "rss-21-a7de0e012d46",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-    "titleEn": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-    "summaryZh": "NYC passed a separate ban on December 12.",
-    "summaryEn": "NYC passed a separate ban on December 12.",
+    "titleZh": "‘Dune’ director says ‘there’s no AI in the film’",
+    "titleEn": "‘Dune’ director says ‘there’s no AI in the film’",
+    "summaryZh": "\"If it replaces human creativity, then there's a problem.\"",
+    "summaryEn": "\"If it replaces human creativity, then there's a problem.\"",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+      "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
     ]
   },
   {
-    "id": "rss-22-ec58ed4a7e9c",
+    "id": "rss-22-b58f6db9e047",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "titleEn": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "summaryZh": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrat",
-    "summaryEn": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "titleZh": "US Senate passes new chip export controls",
+    "titleEn": "US Senate passes new chip export controls",
+    "summaryZh": "The House could take up the bill on Monday.",
+    "summaryEn": "The House could take up the bill on Monday.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
     ]
   },
   {
-    "id": "rss-23-a064e7997338",
+    "id": "rss-23-9c1561fbfb97",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "titleEn": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "summaryZh": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "summaryEn": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "titleZh": "The underrated pleasures of an internet radio",
+    "titleEn": "The underrated pleasures of an internet radio",
+    "summaryZh": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+    "summaryEn": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
     ]
   },
   {
-    "id": "rss-24-ff3b62ea322d",
+    "id": "rss-24-a0b59f8d6d20",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-    "titleEn": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-    "summaryZh": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-    "summaryEn": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "titleZh": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "titleEn": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "summaryZh": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "summaryEn": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,28 +500,28 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
+      "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
     ]
   },
   {
-    "id": "rss-25-b0ef875cf3d2",
-    "category": "tech",
+    "id": "rss-25-5e10875c0c28",
+    "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "The best gadgets to make traveling easier this holiday season",
-    "titleEn": "The best gadgets to make traveling easier this holiday season",
-    "summaryZh": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and conveni",
-    "summaryEn": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+    "titleZh": "TechCrunch Mobility: From a beer run to a driverless truck business",
+    "titleEn": "TechCrunch Mobility: From a beer run to a driverless truck business",
+    "summaryZh": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "summaryEn": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "经济财经"
     ],
     "sources": [
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"
+      "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
     ]
   },
   {
@@ -630,14 +630,14 @@
     ]
   },
   {
-    "id": "rss-31-0730e3cb5d33",
+    "id": "rss-31-3ebbc269a099",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Anti-govt protests erupt in Israel",
-    "titleEn": "Anti-govt protests erupt in Israel",
-    "summaryZh": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-    "summaryEn": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+    "titleZh": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+    "titleEn": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+    "summaryZh": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+    "summaryEn": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,18 +647,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-6f60e5742801",
+    "id": "rss-32-31721115eaa4",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-    "titleEn": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-    "summaryZh": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-    "summaryEn": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+    "titleZh": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+    "titleEn": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+    "summaryZh": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+    "summaryEn": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,39 +668,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+      "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-33-c93ace895523",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Why has Nigeria’s national power grid crashed again?",
-    "titleEn": "Why has Nigeria’s national power grid crashed again?",
-    "summaryZh": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
-    "summaryEn": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-34-358158ca0366",
+    "id": "rss-33-fb1d7aad9a8e",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-    "titleEn": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-    "summaryZh": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-    "summaryEn": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+    "titleZh": "Students narrowly escape university fire in Hama, Syria",
+    "titleEn": "Students narrowly escape university fire in Hama, Syria",
+    "summaryZh": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+    "summaryEn": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -710,28 +689,49 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-35-0a44da014c10",
-    "category": "tech",
+    "id": "rss-34-e0cde62c8ec0",
+    "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Iran claims the US is arming dissidents. Is it true?",
-    "titleEn": "Iran claims the US is arming dissidents. Is it true?",
-    "summaryZh": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-    "summaryEn": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+    "titleZh": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+    "titleEn": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+    "summaryZh": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+    "summaryEn": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "冲突与安全"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-35-4b95d0a00246",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+    "titleEn": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+    "summaryZh": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+    "summaryEn": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss"
     ]
   }
 ]
