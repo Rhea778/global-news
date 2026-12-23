@@ -1,13 +1,55 @@
 [
   {
-    "id": "rss-1-1ee2b4c97a5c",
+    "id": "rss-1-971764b4e0b4",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "titleEn": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "summaryZh": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "summaryEn": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-2-7ea072646dc4",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "SpaceX makes historic double catch of Starship rocket",
+    "titleEn": "SpaceX makes historic double catch of Starship rocket",
+    "summaryZh": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "summaryEn": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-3-9cde53a75af8",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "titleEn": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "summaryZh": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-    "summaryEn": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "titleZh": "What we know about Ukraine's new ballistic missile",
+    "titleEn": "What we know about Ukraine's new ballistic missile",
+    "summaryZh": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+    "summaryEn": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,18 +59,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-ce5fc3b5a31f",
+    "id": "rss-4-80cd6461c4df",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-    "titleEn": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-    "summaryZh": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-    "summaryEn": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+    "titleZh": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "titleEn": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "summaryZh": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "summaryEn": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,39 +80,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-4981f0d137f3",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "titleEn": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "summaryZh": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-    "summaryEn": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-4-7f0886fbf020",
+    "id": "rss-5-4736ddb72071",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "titleEn": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "summaryZh": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-    "summaryEn": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "titleZh": "Six members of Maradona's medical team guilty of contributing to his death",
+    "titleEn": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summaryZh": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "summaryEn": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -80,60 +101,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-5-da43421a0250",
+    "id": "rss-6-4b3c4539978c",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Two polar bears killed in Iceland after rare sighting in country",
-    "titleEn": "Two polar bears killed in Iceland after rare sighting in country",
-    "summaryZh": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-    "summaryEn": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-6-1ab33306c786",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-    "titleEn": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-    "summaryZh": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-    "summaryEn": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
-    ]
-  },
-  {
-    "id": "rss-7-2e370a2f9e4f",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "3 people survive U.S. strike on boat in Eastern Pacific",
-    "titleEn": "3 people survive U.S. strike on boat in Eastern Pacific",
-    "summaryZh": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"n",
-    "summaryEn": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+    "titleZh": "As famine looms, the people of the world's youngest nation are losing hope",
+    "titleEn": "As famine looms, the people of the world's youngest nation are losing hope",
+    "summaryZh": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+    "summaryEn": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -143,18 +122,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+      "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan"
     ]
   },
   {
-    "id": "rss-8-132dbe06e456",
+    "id": "rss-7-5f54a4968c9b",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-    "titleEn": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-    "summaryZh": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid ramp",
-    "summaryEn": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+    "titleZh": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+    "titleEn": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+    "summaryZh": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+    "summaryEn": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -164,39 +143,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+      "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
     ]
   },
   {
-    "id": "rss-9-77f7a126462e",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-    "titleEn": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-    "summaryZh": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-    "summaryEn": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-    ]
-  },
-  {
-    "id": "rss-10-0831dc0313aa",
+    "id": "rss-8-d25097bba9e9",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Hezbollah supporters stream into Beirut for anti-government protest",
-    "titleEn": "Hezbollah supporters stream into Beirut for anti-government protest",
-    "summaryZh": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two ",
-    "summaryEn": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "titleZh": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+    "titleEn": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+    "summaryZh": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in S",
+    "summaryEn": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -206,11 +164,95 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+      "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
     ]
   },
   {
-    "id": "rss-11-9a910e48c615",
+    "id": "rss-9-65da856829c0",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+    "titleEn": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+    "summaryZh": "Officials believe the hackers seek financial gain, not widespread disruption.",
+    "summaryEn": "Officials believe the hackers seek financial gain, not widespread disruption.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+    ]
+  },
+  {
+    "id": "rss-10-0d5e9837e8a2",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+    "titleEn": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+    "summaryZh": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income wor",
+    "summaryEn": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents"
+    ]
+  },
+  {
+    "id": "rss-11-fa77109590d5",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "US homeland security orders Somali refugees to leave country or be deported",
+    "titleEn": "US homeland security orders Somali refugees to leave country or be deported",
+    "summaryZh": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15",
+    "summaryEn": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, s",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+    ]
+  },
+  {
+    "id": "rss-12-6bc79b49399d",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+    "titleEn": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+    "summaryZh": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their coun",
+    "summaryEn": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+    ]
+  },
+  {
+    "id": "rss-13-9a910e48c615",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +273,7 @@
     ]
   },
   {
-    "id": "rss-12-4d3feeff38f1",
+    "id": "rss-14-4d3feeff38f1",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -252,7 +294,7 @@
     ]
   },
   {
-    "id": "rss-13-334380b7d76d",
+    "id": "rss-15-334380b7d76d",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -270,48 +312,6 @@
     ],
     "sourceUrls": [
       "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
-    ]
-  },
-  {
-    "id": "rss-14-5e68c4bcf657",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-    "titleEn": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-    "summaryZh": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to",
-    "summaryEn": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, Unit",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
-    ]
-  },
-  {
-    "id": "rss-15-d8dcf0a7e0e2",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-    "titleEn": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-    "summaryZh": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administratio",
-    "summaryEn": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​fo",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
     ]
   },
   {
@@ -420,14 +420,14 @@
     ]
   },
   {
-    "id": "rss-21-70e02b673f88",
+    "id": "rss-21-560831b9404a",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "titleEn": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "summaryZh": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "summaryEn": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "titleZh": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "titleEn": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "summaryZh": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "summaryEn": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
     ]
   },
   {
-    "id": "rss-22-6ffc80923da9",
+    "id": "rss-22-a48bb2113488",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-    "titleEn": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-    "summaryZh": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-    "summaryEn": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+    "titleZh": "AI agents are asking questions about their consciousness",
+    "titleEn": "AI agents are asking questions about their consciousness",
+    "summaryZh": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+    "summaryEn": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+      "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
     ]
   },
   {
-    "id": "rss-23-28eeadd25a8b",
+    "id": "rss-23-972dd767b109",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Less diligence, smaller stakes — how VC has changed in the last decade",
-    "titleEn": "Less diligence, smaller stakes — how VC has changed in the last decade",
-    "summaryZh": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-    "summaryEn": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+    "titleZh": "SpaceX recovered Starship and its booster together for the first time",
+    "titleEn": "SpaceX recovered Starship and its booster together for the first time",
+    "summaryZh": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+    "summaryEn": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+      "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
     ]
   },
   {
-    "id": "rss-24-3dba3987313e",
+    "id": "rss-24-9085bec2ae90",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "titleEn": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "summaryZh": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "summaryEn": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "titleZh": "Uber and WeRide expand self-driving vehicle partnership to London",
+    "titleEn": "Uber and WeRide expand self-driving vehicle partnership to London",
+    "summaryZh": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+    "summaryEn": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
     ]
   },
   {
-    "id": "rss-25-cb715a564bc6",
+    "id": "rss-25-8100670d07e3",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Slate Auto starts production of its low-cost analog EV pickup truck",
-    "titleEn": "Slate Auto starts production of its low-cost analog EV pickup truck",
-    "summaryZh": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-    "summaryEn": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+    "titleZh": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "titleEn": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "summaryZh": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "summaryEn": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,18 +521,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+      "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
     ]
   },
   {
-    "id": "rss-26-6b27dea7d87c",
+    "id": "rss-26-75db1c3084de",
     "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-    "titleEn": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-    "summaryZh": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-    "summaryEn": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "titleZh": "Job satisfaction trends need a closer look",
+    "titleEn": "Job satisfaction trends need a closer look",
+    "summaryZh": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w Job satisfaction trends need a closer look",
+    "summaryEn": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w Job satisfaction trends need a closer look",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -542,81 +542,18 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/s41586-026-11555-8"
+      "https://www.nature.com/articles/d41586-026-04182-w"
     ]
   },
   {
-    "id": "rss-27-8d12daa4ae0d",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Rest Ye Merry, Scientists: a song for this year's science news",
-    "titleEn": "Rest Ye Merry, Scientists: a song for this year's science news",
-    "summaryZh": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style.",
-    "summaryEn": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-04166-w"
-    ]
-  },
-  {
-    "id": "rss-28-84830d0b18ad",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "US NSF pushes for fast-track PhDs for science students",
-    "titleEn": "US NSF pushes for fast-track PhDs for science students",
-    "summaryZh": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the p",
-    "summaryEn": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-04133-5"
-    ]
-  },
-  {
-    "id": "rss-29-a4a1d4f623d1",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "How to spot the career wins sitting in your inbox",
-    "titleEn": "How to spot the career wins sitting in your inbox",
-    "summaryZh": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2 Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important mes",
-    "summaryEn": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2 Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.",
-    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "Nature News"
-    ],
-    "sourceUrls": [
-      "https://www.nature.com/articles/d41586-026-03968-2"
-    ]
-  },
-  {
-    "id": "rss-30-afee94410375",
+    "id": "rss-27-31a44a41805e",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Author Correction: Towards autonomous medical artificial intelligence agents",
-    "titleEn": "Author Correction: Towards autonomous medical artificial intelligence agents",
-    "summaryZh": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents",
-    "summaryEn": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents",
+    "titleZh": "What is the function of consciousness? The answer could shape AI",
+    "titleEn": "What is the function of consciousness? The answer could shape AI",
+    "summaryZh": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI",
+    "summaryEn": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI",
     "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -626,102 +563,81 @@
       "Nature News"
     ],
     "sourceUrls": [
-      "https://www.nature.com/articles/s41586-026-11551-y"
+      "https://www.nature.com/articles/d41586-026-04185-7"
     ]
   },
   {
-    "id": "rss-31-500bd1c5096d",
-    "category": "security",
+    "id": "rss-28-96d73e962be9",
+    "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "SpaceX catches Starship booster, part one of double catch",
-    "titleEn": "SpaceX catches Starship booster, part one of double catch",
-    "summaryZh": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
-    "summaryEn": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Scientific responsibility does not end at publication",
+    "titleEn": "Scientific responsibility does not end at publication",
+    "summaryZh": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication",
+    "summaryEn": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "科学健康"
     ],
     "sources": [
-      "Al Jazeera"
+      "Nature News"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
+      "https://www.nature.com/articles/d41586-026-04183-9"
     ]
   },
   {
-    "id": "rss-32-dffef203d477",
-    "category": "security",
+    "id": "rss-29-d7c86eeb2f8c",
+    "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Eisenkot leaves for first meeting with President Trump",
-    "titleEn": "Eisenkot leaves for first meeting with President Trump",
-    "summaryZh": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
-    "summaryEn": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Spider bites in the spotlight",
+    "titleEn": "Spider bites in the spotlight",
+    "summaryZh": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1 Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in",
+    "summaryEn": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1 Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "冲突与安全"
+      "科学健康"
     ],
     "sources": [
-      "Al Jazeera"
+      "Nature News"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+      "https://www.nature.com/articles/d41586-026-03729-1"
     ]
   },
   {
-    "id": "rss-33-d472a7c01335",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-    "titleEn": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-    "summaryZh": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
-    "summaryEn": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-34-282361975453",
+    "id": "rss-30-4a40efcd9889",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-    "titleEn": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-    "summaryZh": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
-    "summaryEn": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Journals mustn’t penalize authors who use AI for language support",
+    "titleEn": "Journals mustn’t penalize authors who use AI for language support",
+    "summaryZh": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8 Journals mustn’t penalize authors who use AI for language support",
+    "summaryEn": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8 Journals mustn’t penalize authors who use AI for language support",
+    "detailZh": "来源：Nature News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Nature News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "科技"
     ],
     "sources": [
-      "Al Jazeera"
+      "Nature News"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
+      "https://www.nature.com/articles/d41586-026-04184-8"
     ]
   },
   {
-    "id": "rss-35-c294bf106a32",
+    "id": "rss-31-cd32eda75427",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Six-storey building collapses in Konya, Turkiye",
-    "titleEn": "Six-storey building collapses in Konya, Turkiye",
-    "summaryZh": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
-    "summaryEn": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+    "titleZh": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "titleEn": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "summaryZh": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
+    "summaryEn": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -731,7 +647,91 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-32-bc1a8e3b7598",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Anti-Eisenkot government protests in Israel",
+    "titleEn": "Anti-Eisenkot government protests in Israel",
+    "summaryZh": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+    "summaryEn": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-33-f36af494dae1",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Eisenkot thanks ‘best friend of Israel’ Trump",
+    "titleEn": "Eisenkot thanks ‘best friend of Israel’ Trump",
+    "summaryZh": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+    "summaryEn": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-34-77b1dbb4795e",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+    "titleEn": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+    "summaryZh": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+    "summaryEn": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-35-bda235693d37",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "SpaceX completes historic double-catch of orbital rocket",
+    "titleEn": "SpaceX completes historic double-catch of orbital rocket",
+    "summaryZh": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+    "summaryEn": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
     ]
   }
 ]
