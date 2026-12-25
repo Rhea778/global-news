@@ -1,13 +1,13 @@
 [
   {
-    "id": "rss-1-af5ddbcad48b",
+    "id": "rss-1-66ac60b62caa",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "titleEn": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "summaryZh": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "summaryEn": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+    "titleZh": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "titleEn": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "summaryZh": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+    "summaryEn": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,39 +17,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-46d73c7ec340",
-    "category": "economy",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "US and China agree to extend trade truce by six months",
-    "titleEn": "US and China agree to extend trade truce by six months",
-    "summaryZh": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "summaryEn": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "经济财经"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-3-c585becafe0e",
+    "id": "rss-2-ce86bfbe4218",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    "titleEn": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    "summaryZh": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "summaryEn": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "titleZh": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "titleEn": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "summaryZh": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+    "summaryEn": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,123 +38,81 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-36e1d42fb9e7",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "titleEn": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "summaryZh": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "summaryEn": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-5-e77713ca8bc1",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-    "titleEn": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-    "summaryZh": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-    "summaryEn": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-6-814476ddf10b",
+    "id": "rss-3-853ba80b35da",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-    "titleEn": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-    "summaryZh": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-    "summaryEn": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "titleEn": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "summaryZh": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "summaryEn": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "冲突与安全"
     ],
     "sources": [
-      "NPR World"
+      "BBC News"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+      "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-7-accaf96acded",
+    "id": "rss-4-931b582cb4d3",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-    "titleEn": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-    "summaryZh": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-",
-    "summaryEn": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "titleEn": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "summaryZh": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    "summaryEn": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "国际时政"
     ],
     "sources": [
-      "NPR World"
+      "BBC News"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump"
+      "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-8-845d6fcc47ff",
-    "category": "world",
+    "id": "rss-5-0906188ab5b1",
+    "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Did your holiday flight get delayed or canceled? Here's what to do first",
-    "titleEn": "Did your holiday flight get delayed or canceled? Here's what to do first",
-    "summaryZh": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-    "summaryEn": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Demand for cash jumps in Canada after cyber-attack warning",
+    "titleEn": "Demand for cash jumps in Canada after cyber-attack warning",
+    "summaryZh": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "summaryEn": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "国际时政"
+      "冲突与安全"
     ],
     "sources": [
-      "NPR World"
+      "BBC News"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips"
+      "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-9-e68818173bc1",
+    "id": "rss-6-df4961c2ed4d",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-    "titleEn": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-    "summaryZh": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action",
-    "summaryEn": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+    "titleZh": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+    "titleEn": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+    "summaryZh": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machak",
+    "summaryEn": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -185,18 +122,60 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+      "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
     ]
   },
   {
-    "id": "rss-10-4b3c4539978c",
+    "id": "rss-7-fc309d1e2d3f",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "titleEn": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "summaryZh": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and O",
+    "summaryEn": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    ]
+  },
+  {
+    "id": "rss-8-32fc7d70982e",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "titleEn": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "summaryZh": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia lau",
+    "summaryEn": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+    ]
+  },
+  {
+    "id": "rss-9-db990cb9e309",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "As famine looms, the people of the world's youngest nation are losing hope",
-    "titleEn": "As famine looms, the people of the world's youngest nation are losing hope",
-    "summaryZh": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-    "summaryEn": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+    "titleZh": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "titleEn": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "summaryZh": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent yea",
+    "summaryEn": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -206,7 +185,28 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan"
+      "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+    ]
+  },
+  {
+    "id": "rss-10-391fab39491d",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+    "titleEn": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+    "summaryZh": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her",
+    "summaryEn": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
     ]
   },
   {
@@ -315,7 +315,28 @@
     ]
   },
   {
-    "id": "rss-16-3271ebba9712",
+    "id": "rss-16-8695fe737934",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "titleEn": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "summaryZh": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+    "summaryEn": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "CNBC Economy"
+    ],
+    "sourceUrls": [
+      "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+    ]
+  },
+  {
+    "id": "rss-17-3271ebba9712",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -336,7 +357,7 @@
     ]
   },
   {
-    "id": "rss-17-645c1c50532b",
+    "id": "rss-18-645c1c50532b",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -357,7 +378,7 @@
     ]
   },
   {
-    "id": "rss-18-64960752b773",
+    "id": "rss-19-64960752b773",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -378,7 +399,7 @@
     ]
   },
   {
-    "id": "rss-19-dcd6a6f306e6",
+    "id": "rss-20-dcd6a6f306e6",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -399,35 +420,14 @@
     ]
   },
   {
-    "id": "rss-20-49687c54f018",
-    "category": "economy",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "titleEn": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "summaryZh": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-    "summaryEn": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "经济财经"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-    ]
-  },
-  {
-    "id": "rss-21-afb5de3acfc7",
+    "id": "rss-21-c556a47a1de8",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "titleEn": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "summaryZh": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "summaryEn": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "titleZh": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "titleEn": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "summaryZh": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over",
+    "summaryEn": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     ]
   },
   {
-    "id": "rss-22-7d2d7bf04609",
+    "id": "rss-22-82d1d3a3f364",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Tesla delivers its first Cybercab to a private customer",
-    "titleEn": "Tesla delivers its first Cybercab to a private customer",
-    "summaryZh": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into wh",
-    "summaryEn": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+    "titleZh": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "titleEn": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "summaryZh": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+    "summaryEn": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
     ]
   },
   {
-    "id": "rss-23-cd2da7871ea3",
+    "id": "rss-23-221d5fba85d4",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "titleEn": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "summaryZh": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from indep",
-    "summaryEn": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "titleZh": "Why tech made us feel insane this year",
+    "titleEn": "Why tech made us feel insane this year",
+    "summaryZh": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "summaryEn": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
     ]
   },
   {
-    "id": "rss-24-f5c85fb931b0",
+    "id": "rss-24-42591994c18e",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "titleEn": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "summaryZh": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "summaryEn": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "titleZh": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "titleEn": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "summaryZh": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+    "summaryEn": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
     ]
   },
   {
-    "id": "rss-25-c5dd11cfe308",
+    "id": "rss-25-ff1d0d2ea57e",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "titleEn": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "summaryZh": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "summaryEn": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "titleZh": "Popular to-do app Things now works with ChatGPT and Claude",
+    "titleEn": "Popular to-do app Things now works with ChatGPT and Claude",
+    "summaryZh": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "summaryEn": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -521,7 +521,7 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     ]
   },
   {
@@ -630,14 +630,14 @@
     ]
   },
   {
-    "id": "rss-31-d15e94afcbd2",
+    "id": "rss-31-5be98e705ed1",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "US judge halts Trump administration’s bid to expel Somali refugees",
-    "titleEn": "US judge halts Trump administration’s bid to expel Somali refugees",
-    "summaryZh": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
-    "summaryEn": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+    "titleZh": "Gaza’s Christians mark fourth Christmas amid genocide",
+    "titleEn": "Gaza’s Christians mark fourth Christmas amid genocide",
+    "summaryZh": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
+    "summaryEn": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,18 +647,39 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-341a9ba8ee67",
+    "id": "rss-32-9b27a1347a47",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Libya reopens Tripoli International Airport after 12 years of closure",
+    "titleEn": "Libya reopens Tripoli International Airport after 12 years of closure",
+    "summaryZh": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
+    "summaryEn": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-33-fdd3877f16e2",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Catherine Pollard becomes first woman to lead UN on interim basis",
-    "titleEn": "Catherine Pollard becomes first woman to lead UN on interim basis",
-    "summaryZh": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
-    "summaryEn": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+    "titleZh": "A Christmas message from the International Space Station",
+    "titleEn": "A Christmas message from the International Space Station",
+    "summaryZh": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+    "summaryEn": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,39 +689,39 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-33-b851bbaa2a37",
-    "category": "economy",
+    "id": "rss-34-4810b6cedf06",
+    "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "US and China extend trade truce by 6 months, Trump administration says",
-    "titleEn": "US and China extend trade truce by 6 months, Trump administration says",
-    "summaryZh": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
-    "summaryEn": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+    "titleZh": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "titleEn": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "summaryZh": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+    "summaryEn": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "经济财经"
+      "科技"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-5f8cf9bce19d",
+    "id": "rss-35-f089590f2783",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-    "titleEn": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-    "summaryZh": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
-    "summaryEn": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+    "titleZh": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+    "titleEn": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+    "summaryZh": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+    "summaryEn": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -710,28 +731,7 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-35-8432b03c8189",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-    "titleEn": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-    "summaryZh": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-    "summaryEn": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+      "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
     ]
   }
 ]
