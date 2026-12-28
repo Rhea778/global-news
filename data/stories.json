@@ -1,17 +1,17 @@
 [
   {
     "id": "rss-1-9f92ca6717ab",
-    "category": "tech",
+    "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Hezbollah's top military commander targeted in air strike, Israel says",
-    "titleEn": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "titleZh": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "titleEn": "Funeral held for Hezbollah commander killed in Israeli strike",
     "summaryZh": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "summaryEn": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "国际时政"
     ],
     "sources": [
       "BBC News"
@@ -21,14 +21,35 @@
     ]
   },
   {
-    "id": "rss-2-c89fbb4aa13f",
+    "id": "rss-2-1829b34c4596",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Serbia's student-led movement declares victory in presidential election",
+    "titleEn": "Serbia's student-led movement declares victory in presidential election",
+    "summaryZh": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "summaryEn": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-3-e3bdc3359e01",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "titleEn": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "summaryZh": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-    "summaryEn": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "titleZh": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "titleEn": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "summaryZh": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "summaryEn": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,18 +59,39 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-d8aad28a0ac3",
+    "id": "rss-4-592a876d217e",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "titleEn": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "summaryZh": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+    "summaryEn": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-5-f904532cbb48",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "titleEn": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "summaryZh": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "summaryEn": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "titleZh": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "titleEn": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "summaryZh": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "summaryEn": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,60 +101,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-48bf71ab2064",
+    "id": "rss-6-44cccc89f131",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "titleEn": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "summaryZh": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "summaryEn": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-5-f163061b81bb",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-    "titleEn": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-    "summaryZh": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "summaryEn": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-6-b14486cccbc5",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-    "titleEn": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-    "summaryZh": "The UN names its first female Secretary-General — but only for two months.",
-    "summaryEn": "The UN names its first female Secretary-General — but only for two months.",
+    "titleZh": "Indian nun who accused a bishop of rape launches a clothing brand",
+    "titleEn": "Indian nun who accused a bishop of rape launches a clothing brand",
+    "summaryZh": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
+    "summaryEn": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -122,60 +122,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027"
+      "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand"
     ]
   },
   {
-    "id": "rss-7-996780c19602",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-    "titleEn": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-    "summaryZh": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protest",
-    "summaryEn": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
-    ]
-  },
-  {
-    "id": "rss-8-8385e209006c",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-    "titleEn": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-    "summaryZh": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
-    "summaryEn": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
-    ]
-  },
-  {
-    "id": "rss-9-09670392f8ef",
+    "id": "rss-7-f3660c7f3d11",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Boko Haram attack kills dozens of Chadian soldiers",
-    "titleEn": "Boko Haram attack kills dozens of Chadian soldiers",
-    "summaryZh": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-    "summaryEn": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+    "titleZh": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "titleEn": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "summaryZh": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorate",
+    "summaryEn": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limit",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -185,18 +143,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+      "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
     ]
   },
   {
-    "id": "rss-10-8473312d8a4c",
+    "id": "rss-8-5a3b93d83b4f",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Russia hits Kyiv with missiles after Christmas truce ends",
-    "titleEn": "Russia hits Kyiv with missiles after Christmas truce ends",
-    "summaryZh": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-    "summaryEn": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+    "titleZh": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "titleEn": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "summaryZh": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "summaryEn": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -206,11 +164,74 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+      "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     ]
   },
   {
-    "id": "rss-11-dbf991f6e4b9",
+    "id": "rss-9-8e38cba3fd59",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "titleEn": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "summaryZh": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in sever",
+    "summaryEn": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+    ]
+  },
+  {
+    "id": "rss-10-18976dcff16e",
+    "category": "science",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+    "titleEn": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+    "summaryZh": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a m",
+    "summaryEn": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科学健康"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
+    ]
+  },
+  {
+    "id": "rss-11-328164314b7a",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+    "titleEn": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+    "summaryZh": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queu",
+    "summaryEn": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuter",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+    ]
+  },
+  {
+    "id": "rss-12-dbf991f6e4b9",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +252,7 @@
     ]
   },
   {
-    "id": "rss-12-ec64b96615ce",
+    "id": "rss-13-ec64b96615ce",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -252,7 +273,7 @@
     ]
   },
   {
-    "id": "rss-13-f8ed9ceaedef",
+    "id": "rss-14-f8ed9ceaedef",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -273,7 +294,7 @@
     ]
   },
   {
-    "id": "rss-14-dd2e9f322c5f",
+    "id": "rss-15-dd2e9f322c5f",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -291,27 +312,6 @@
     ],
     "sourceUrls": [
       "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
-    ]
-  },
-  {
-    "id": "rss-15-fa77109590d5",
-    "category": "security",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "US homeland security orders Somali refugees to leave country or be deported",
-    "titleEn": "US homeland security orders Somali refugees to leave country or be deported",
-    "summaryZh": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15",
-    "summaryEn": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, s",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "冲突与安全"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
     ]
   },
   {
@@ -420,14 +420,14 @@
     ]
   },
   {
-    "id": "rss-21-1088c21ad796",
+    "id": "rss-21-9c96e181c491",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "titleEn": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "summaryZh": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five wor",
-    "summaryEn": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "titleZh": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "titleEn": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "summaryZh": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "summaryEn": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
     ]
   },
   {
-    "id": "rss-22-dd7a0d337166",
+    "id": "rss-22-a7b8f479dab7",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "It’s a tough time for influencers",
-    "titleEn": "It’s a tough time for influencers",
-    "summaryZh": "There’s been a sharp downturn in the financial prospects for most influencers.",
-    "summaryEn": "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "titleZh": "Tired of doomscrolling? Try these apps instead",
+    "titleEn": "Tired of doomscrolling? Try these apps instead",
+    "summaryZh": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+    "summaryEn": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +458,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+      "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
     ]
   },
   {
-    "id": "rss-23-a2c63a5590a1",
+    "id": "rss-23-1bb9f4b8416c",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "titleEn": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "summaryZh": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-    "summaryEn": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "titleZh": "Elizabeth Holmes has a new legal team",
+    "titleEn": "Elizabeth Holmes has a new legal team",
+    "summaryZh": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+    "summaryEn": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
     ]
   },
   {
-    "id": "rss-24-66f30a4bb19f",
+    "id": "rss-24-8e170930ce66",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-    "titleEn": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-    "summaryZh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selecte",
-    "summaryEn": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "titleZh": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "titleEn": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "summaryZh": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "summaryEn": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,39 +500,39 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
     ]
   },
   {
-    "id": "rss-25-36ebc8e99fdd",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-    "titleEn": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-    "summaryZh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-    "summaryEn": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
-    ]
-  },
-  {
-    "id": "rss-26-03b63284f25b",
+    "id": "rss-25-740459231b16",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Arab bus driver attacked by group of yeshiva Jews",
-    "titleEn": "Arab bus driver attacked by group of yeshiva Jews",
-    "summaryZh": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-    "summaryEn": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+    "titleZh": "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "titleEn": "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "summaryZh": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+    "summaryEn": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    ]
+  },
+  {
+    "id": "rss-26-94daf26f6769",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Third Christmas stampede in Nigeria kills 12",
+    "titleEn": "Third Christmas stampede in Nigeria kills 12",
+    "summaryZh": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+    "summaryEn": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -542,18 +542,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-27-aab88379ffbb",
+    "id": "rss-27-c029070d1d14",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Dominican Republic seizes Cuba-bound fuel shipment",
-    "titleEn": "Dominican Republic seizes Cuba-bound fuel shipment",
-    "summaryZh": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-    "summaryEn": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+    "titleZh": "Key Malaysian political coalition heeds king, agrees to stay in government",
+    "titleEn": "Key Malaysian political coalition heeds king, agrees to stay in government",
+    "summaryZh": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+    "summaryEn": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -563,18 +563,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-28-1dcdd691929a",
+    "id": "rss-28-adc3795ba039",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-    "titleEn": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-    "summaryZh": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
-    "summaryEn": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+    "titleZh": "Serbia’s Saicic set to win presidential vote",
+    "titleEn": "Serbia’s Saicic set to win presidential vote",
+    "summaryZh": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+    "summaryEn": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -584,49 +584,49 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-29-d8efb1a48ad7",
-    "category": "tech",
+    "id": "rss-29-d35ddd442c2e",
+    "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-    "titleEn": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-    "summaryZh": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
-    "summaryEn": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+    "titleZh": "After France, who will shape the Sahel?",
+    "titleEn": "After France, who will shape the Sahel?",
+    "summaryZh": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+    "summaryEn": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "冲突与安全"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-30-9aa8572da230",
-    "category": "tech",
+    "id": "rss-30-af53d24f441a",
+    "category": "science",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-    "titleEn": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-    "summaryZh": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
-    "summaryEn": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
+    "titleZh": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+    "titleEn": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+    "summaryZh": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+    "summaryEn": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
-      "科技"
+      "科学健康"
     ],
     "sources": [
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
     ]
   }
 ]
