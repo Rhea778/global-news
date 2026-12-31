@@ -1,13 +1,55 @@
 [
   {
-    "id": "rss-1-7928b3009395",
+    "id": "rss-1-201de138a446",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "titleEn": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "summaryZh": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "summaryEn": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-2-29f7d0f631e7",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "titleEn": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "summaryZh": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+    "summaryEn": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-3-fc088c593613",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "titleEn": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "summaryZh": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-    "summaryEn": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+    "titleZh": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "titleEn": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "summaryZh": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+    "summaryEn": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,18 +59,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-f96bf6afa4e4",
+    "id": "rss-4-d05e1ab8c165",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Cuba backlash puts distance between US and European allies",
-    "titleEn": "Cuba backlash puts distance between US and European allies",
-    "summaryZh": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-    "summaryEn": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+    "titleZh": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "titleEn": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "summaryZh": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+    "summaryEn": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -38,18 +80,18 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-3-457cd696cbf7",
+    "id": "rss-5-6ab29b8ffef4",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Cubans tell of anxiety and fears over what could follow US strikes",
-    "titleEn": "Cubans tell of anxiety and fears over what could follow US strikes",
-    "summaryZh": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-    "summaryEn": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+    "titleZh": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "titleEn": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "summaryZh": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+    "summaryEn": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -59,60 +101,102 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-4-7b91e58084be",
+    "id": "rss-6-2d415d5c40a6",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Greetings from Iraq's central marshes, where water is returning after drought",
+    "titleEn": "Greetings from Iraq's central marshes, where water is returning after drought",
+    "summaryZh": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+    "summaryEn": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
+    ]
+  },
+  {
+    "id": "rss-7-d85ea1cce0c1",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+    "titleEn": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+    "summaryZh": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+    "summaryEn": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+    ]
+  },
+  {
+    "id": "rss-8-f66126236124",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "titleEn": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "summaryZh": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+    "summaryEn": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+    ]
+  },
+  {
+    "id": "rss-9-29ab55ff0eec",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Google says cutting-edge AI code stolen in Christmas hack",
-    "titleEn": "Google says cutting-edge AI code stolen in Christmas hack",
-    "summaryZh": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-    "summaryEn": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "titleZh": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+    "titleEn": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+    "summaryZh": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+    "summaryEn": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
       "科技"
     ],
     "sources": [
-      "BBC News"
+      "NPR World"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
     ]
   },
   {
-    "id": "rss-5-e26d74fc19aa",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Adoption rights campaigner Philomena Lee dies aged 93",
-    "titleEn": "Adoption rights campaigner Philomena Lee dies aged 93",
-    "summaryZh": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-    "summaryEn": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-6-0641fb793c3e",
+    "id": "rss-10-b5b52b40622d",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "UN Condemns U.S. Strikes while Miami cheers",
-    "titleEn": "UN Condemns U.S. Strikes while Miami cheers",
-    "summaryZh": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-    "summaryEn": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+    "titleZh": "Five moments that defined the U.S.-Cuba relationship",
+    "titleEn": "Five moments that defined the U.S.-Cuba relationship",
+    "summaryZh": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+    "summaryEn": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -122,91 +206,7 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
-    ]
-  },
-  {
-    "id": "rss-7-43f274b4474a",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Life goes on in Havana the day after",
-    "titleEn": "Life goes on in Havana the day after",
-    "summaryZh": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, wa",
-    "summaryEn": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
-    ]
-  },
-  {
-    "id": "rss-8-94c9a75aeedf",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "8,000-year-old cave art under threat from mining boom in Turkey",
-    "titleEn": "8,000-year-old cave art under threat from mining boom in Turkey",
-    "summaryZh": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-    "summaryEn": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art"
-    ]
-  },
-  {
-    "id": "rss-9-ac12e2d2e4e5",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-    "titleEn": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-    "summaryZh": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-    "summaryEn": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-    ]
-  },
-  {
-    "id": "rss-10-c0192e2f04c9",
-    "category": "science",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-    "titleEn": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-    "summaryZh": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examin",
-    "summaryEn": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科学健康"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+      "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
     ]
   },
   {
@@ -315,7 +315,28 @@
     ]
   },
   {
-    "id": "rss-16-8695fe737934",
+    "id": "rss-16-0cff8456d2b9",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "China's factory activity contracts for a third straight month",
+    "titleEn": "China's factory activity contracts for a third straight month",
+    "summaryZh": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+    "summaryEn": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "CNBC Economy"
+    ],
+    "sourceUrls": [
+      "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    ]
+  },
+  {
+    "id": "rss-17-8695fe737934",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -336,7 +357,7 @@
     ]
   },
   {
-    "id": "rss-17-3271ebba9712",
+    "id": "rss-18-3271ebba9712",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -357,7 +378,7 @@
     ]
   },
   {
-    "id": "rss-18-645c1c50532b",
+    "id": "rss-19-645c1c50532b",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -378,7 +399,7 @@
     ]
   },
   {
-    "id": "rss-19-64960752b773",
+    "id": "rss-20-64960752b773",
     "category": "economy",
     "importance": 6,
     "sourcesCount": 1,
@@ -399,35 +420,14 @@
     ]
   },
   {
-    "id": "rss-20-dcd6a6f306e6",
+    "id": "rss-21-e4d62fd22638",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-    "titleEn": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-    "summaryZh": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-    "summaryEn": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-    "detailZh": "来源：CNBC Economy。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: CNBC Economy. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "CNBC Economy"
-    ],
-    "sourceUrls": [
-      "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-    ]
-  },
-  {
-    "id": "rss-21-fe00794231f4",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-    "titleEn": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-    "summaryZh": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-    "summaryEn": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "titleZh": "Is Kalshi stacked against the little guy?",
+    "titleEn": "Is Kalshi stacked against the little guy?",
+    "summaryZh": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+    "summaryEn": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -437,18 +437,39 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
     ]
   },
   {
-    "id": "rss-22-64ebc72ed8fe",
+    "id": "rss-22-b5201e0bef00",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "The worst hacks, breaches, and cyberattacks of 2026",
+    "titleEn": "The worst hacks, breaches, and cyberattacks of 2026",
+    "summaryZh": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of ",
+    "summaryEn": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+    ]
+  },
+  {
+    "id": "rss-23-7da3bf2cda7f",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "We dug, we pestered, we published: our favorite scoops of 2026",
-    "titleEn": "We dug, we pestered, we published: our favorite scoops of 2026",
-    "summaryZh": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-    "summaryEn": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "titleZh": "Geothermal promises to start reshaping the grid in 2027",
+    "titleEn": "Geothermal promises to start reshaping the grid in 2027",
+    "summaryZh": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+    "summaryEn": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -458,18 +479,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+      "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
     ]
   },
   {
-    "id": "rss-23-9228559bb965",
+    "id": "rss-24-b9e720525159",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "XPeng CEO says humanoid robots could become more profitable than its cars",
-    "titleEn": "XPeng CEO says humanoid robots could become more profitable than its cars",
-    "summaryZh": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four",
-    "summaryEn": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "titleZh": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+    "titleEn": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+    "summaryZh": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+    "summaryEn": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -479,18 +500,18 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
     ]
   },
   {
-    "id": "rss-24-9f757dfb8f1d",
+    "id": "rss-25-d790ec403df2",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-    "titleEn": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-    "summaryZh": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are kee",
-    "summaryEn": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with at",
+    "titleZh": "How to get the AI pop-ups in your Google Docs to go away",
+    "titleEn": "How to get the AI pop-ups in your Google Docs to go away",
+    "summaryZh": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "summaryEn": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
     "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -500,28 +521,7 @@
       "TechCrunch"
     ],
     "sourceUrls": [
-      "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
-    ]
-  },
-  {
-    "id": "rss-25-7499833cc40e",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Why nuclear startups are supersizing their small modular reactors",
-    "titleEn": "Why nuclear startups are supersizing their small modular reactors",
-    "summaryZh": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventiona",
-    "summaryEn": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
+      "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
     ]
   },
   {
@@ -630,35 +630,14 @@
     ]
   },
   {
-    "id": "rss-31-fba7125b2db3",
-    "category": "economy",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-    "titleEn": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-    "summaryZh": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
-    "summaryEn": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "经济财经"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-32-fc9e43dd714f",
+    "id": "rss-31-b8fff77c40aa",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Muslims in German town to lose prayer space after AfD resolution",
-    "titleEn": "Muslims in German town to lose prayer space after AfD resolution",
-    "summaryZh": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
-    "summaryEn": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+    "titleZh": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+    "titleEn": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+    "summaryZh": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+    "summaryEn": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,18 +647,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-33-9fc92b02ffbd",
+    "id": "rss-32-dffe61157d4a",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-    "titleEn": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-    "summaryZh": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
-    "summaryEn": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+    "titleZh": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+    "titleEn": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+    "summaryZh": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+    "summaryEn": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -689,39 +668,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-659e36214967",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-    "titleEn": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-    "summaryZh": "Border residents weigh security concerns against family ties and livelihoods.",
-    "summaryEn": "Border residents weigh security concerns against family ties and livelihoods.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-35-0bc867c4b2f8",
+    "id": "rss-33-d82ed0133523",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-    "titleEn": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-    "summaryZh": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
-    "summaryEn": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+    "titleZh": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+    "titleEn": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+    "summaryZh": "This is a breaking news story.",
+    "summaryEn": "This is a breaking news story.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -731,7 +689,49 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-34-9ee2fe3d001c",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Why does Gadarif matter in Sudan’s war?",
+    "titleEn": "Why does Gadarif matter in Sudan’s war?",
+    "summaryZh": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+    "summaryEn": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-35-b4e14c2210ea",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Hong Kong lights up skies with its largest-ever drone show",
+    "titleEn": "Hong Kong lights up skies with its largest-ever drone show",
+    "summaryZh": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+    "summaryEn": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss"
     ]
   }
 ]
