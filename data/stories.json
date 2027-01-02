@@ -1,13 +1,13 @@
 [
   {
-    "id": "rss-1-e044c17659b4",
+    "id": "rss-1-02eb53c2e05f",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "At least 60 dead after avalanche buries Kashmir village",
-    "titleEn": "At least 60 dead after avalanche buries Kashmir village",
-    "summaryZh": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-    "summaryEn": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+    "titleZh": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "titleEn": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "summaryZh": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+    "summaryEn": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
     "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -17,165 +17,102 @@
       "BBC News"
     ],
     "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
     ]
   },
   {
-    "id": "rss-2-f98e7f950aef",
+    "id": "rss-2-707866bd5227",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Inside Havana shipyard targeted by US strikes",
+    "titleEn": "Inside Havana shipyard targeted by US strikes",
+    "summaryZh": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    "summaryEn": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-3-85e3859ab4d1",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "titleEn": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "summaryZh": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    "summaryEn": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-4-b03f61a69359",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "titleEn": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "summaryZh": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "summaryEn": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-5-45cfb516f509",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "titleEn": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "summaryZh": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+    "summaryEn": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "BBC News"
+    ],
+    "sourceUrls": [
+      "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "id": "rss-6-064f15eaf4db",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "titleEn": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "summaryZh": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "summaryEn": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-3-4a6f35264814",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "'The toughest year for Cubans' - BBC reports from Havana",
-    "titleEn": "'The toughest year for Cubans' - BBC reports from Havana",
-    "summaryZh": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-    "summaryEn": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-4-3ccf670547e9",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Trump says US working to get stranded Americans out of Cuba",
-    "titleEn": "Trump says US working to get stranded Americans out of Cuba",
-    "summaryZh": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-    "summaryEn": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-5-5860664b91dc",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "titleEn": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "summaryZh": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-    "summaryEn": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-    "detailZh": "来源：BBC News。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: BBC News. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "BBC News"
-    ],
-    "sourceUrls": [
-      "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
-    ]
-  },
-  {
-    "id": "rss-6-8b8cd508a126",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-    "titleEn": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-    "summaryZh": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to",
-    "summaryEn": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing"
-    ]
-  },
-  {
-    "id": "rss-7-54ef77b7b814",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-    "titleEn": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-    "summaryZh": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-    "summaryEn": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
-    ]
-  },
-  {
-    "id": "rss-8-6cbe4322e63f",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-    "titleEn": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-    "summaryZh": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-    "summaryEn": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "NPR World"
-    ],
-    "sourceUrls": [
-      "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-    ]
-  },
-  {
-    "id": "rss-9-9ef3835bb9c0",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-    "titleEn": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-    "summaryZh": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for ",
-    "summaryEn": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+    "titleZh": "The U.S. and Israel have launched new strikes against Iran",
+    "titleEn": "The U.S. and Israel have launched new strikes against Iran",
+    "summaryZh": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "summaryEn": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -185,18 +122,18 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+      "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
     ]
   },
   {
-    "id": "rss-10-2d415d5c40a6",
+    "id": "rss-7-ad676ea88323",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Greetings from Iraq's central marshes, where water is returning after drought",
-    "titleEn": "Greetings from Iraq's central marshes, where water is returning after drought",
-    "summaryZh": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-    "summaryEn": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+    "titleZh": "Avalanches kill dozens in the Indian Himalayas",
+    "titleEn": "Avalanches kill dozens in the Indian Himalayas",
+    "summaryZh": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+    "summaryEn": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
     "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -206,11 +143,95 @@
       "NPR World"
     ],
     "sourceUrls": [
-      "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
+      "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
     ]
   },
   {
-    "id": "rss-11-20ed6ef775f0",
+    "id": "rss-8-76f3236b6853",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+    "titleEn": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+    "summaryZh": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+    "summaryEn": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders"
+    ]
+  },
+  {
+    "id": "rss-9-4ad020d510fc",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+    "titleEn": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+    "summaryZh": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an ",
+    "summaryEn": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+    ]
+  },
+  {
+    "id": "rss-10-c69a1d531aee",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Pope urges peace and salvation for world dominated by 'worship of power'",
+    "titleEn": "Pope urges peace and salvation for world dominated by 'worship of power'",
+    "summaryZh": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+    "summaryEn": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+    "detailZh": "来源：NPR World。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: NPR World. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "NPR World"
+    ],
+    "sourceUrls": [
+      "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+    ]
+  },
+  {
+    "id": "rss-11-04cdca0372d5",
+    "category": "world",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+    "titleEn": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+    "summaryZh": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have",
+    "summaryEn": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made ",
+    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "国际时政"
+    ],
+    "sources": [
+      "The Guardian"
+    ],
+    "sourceUrls": [
+      "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+    ]
+  },
+  {
+    "id": "rss-12-20ed6ef775f0",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -231,7 +252,7 @@
     ]
   },
   {
-    "id": "rss-12-7205cbc5c81f",
+    "id": "rss-13-7205cbc5c81f",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -252,7 +273,7 @@
     ]
   },
   {
-    "id": "rss-13-30359e614c7f",
+    "id": "rss-14-30359e614c7f",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -273,7 +294,7 @@
     ]
   },
   {
-    "id": "rss-14-c26f67c7cc23",
+    "id": "rss-15-c26f67c7cc23",
     "category": "world",
     "importance": 6,
     "sourcesCount": 1,
@@ -291,27 +312,6 @@
     ],
     "sourceUrls": [
       "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
-    ]
-  },
-  {
-    "id": "rss-15-328164314b7a",
-    "category": "world",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-    "titleEn": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-    "summaryZh": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queu",
-    "summaryEn": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuter",
-    "detailZh": "来源：The Guardian。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: The Guardian. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "国际时政"
-    ],
-    "sources": [
-      "The Guardian"
-    ],
-    "sourceUrls": [
-      "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
     ]
   },
   {
@@ -420,7 +420,49 @@
     ]
   },
   {
-    "id": "rss-21-212a22a69440",
+    "id": "rss-21-141e9de57286",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "How to regain control of your feed if you’re sticking with social media",
+    "titleEn": "How to regain control of your feed if you’re sticking with social media",
+    "summaryZh": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and ",
+    "summaryEn": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    ]
+  },
+  {
+    "id": "rss-22-5090f6b18d17",
+    "category": "tech",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "SPACs are back, and robot makers are lining up to use them",
+    "titleEn": "SPACs are back, and robot makers are lining up to use them",
+    "summaryZh": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+    "summaryEn": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "科技"
+    ],
+    "sources": [
+      "TechCrunch"
+    ],
+    "sourceUrls": [
+      "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+    ]
+  },
+  {
+    "id": "rss-23-212a22a69440",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -441,7 +483,7 @@
     ]
   },
   {
-    "id": "rss-22-a1e8725328a2",
+    "id": "rss-24-a1e8725328a2",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -462,7 +504,7 @@
     ]
   },
   {
-    "id": "rss-23-787488f77b6e",
+    "id": "rss-25-787488f77b6e",
     "category": "tech",
     "importance": 6,
     "sourcesCount": 1,
@@ -480,48 +522,6 @@
     ],
     "sourceUrls": [
       "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
-    ]
-  },
-  {
-    "id": "rss-24-5f9823284ac3",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-    "titleEn": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-    "summaryZh": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-    "summaryEn": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
-    ]
-  },
-  {
-    "id": "rss-25-6afc0a07b990",
-    "category": "tech",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "The next wave of fusion power startups promises to do it cheaper and faster",
-    "titleEn": "The next wave of fusion power startups promises to do it cheaper and faster",
-    "summaryZh": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-    "summaryEn": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-    "detailZh": "来源：TechCrunch。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: TechCrunch. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "科技"
-    ],
-    "sources": [
-      "TechCrunch"
-    ],
-    "sourceUrls": [
-      "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
     ]
   },
   {
@@ -630,14 +630,14 @@
     ]
   },
   {
-    "id": "rss-31-7719453b97bd",
+    "id": "rss-31-b624b4f4109b",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-    "titleEn": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-    "summaryZh": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-    "summaryEn": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+    "titleZh": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+    "titleEn": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+    "summaryZh": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+    "summaryEn": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -647,18 +647,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+      "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-32-189cef34bf93",
+    "id": "rss-32-28e9294cff50",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Trump announces 15 percent tariff on copper imports to US",
-    "titleEn": "Trump announces 15 percent tariff on copper imports to US",
-    "summaryZh": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-    "summaryEn": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+    "titleZh": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "titleEn": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "summaryZh": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+    "summaryEn": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -668,18 +668,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-33-f3b31d0d0f1d",
+    "id": "rss-33-b26c846dca4d",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Nigeria recalls UN ambassador over Cuba remarks",
-    "titleEn": "Nigeria recalls UN ambassador over Cuba remarks",
-    "summaryZh": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-    "summaryEn": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+    "titleZh": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+    "titleEn": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+    "summaryZh": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+    "summaryEn": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -689,39 +689,18 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
     ]
   },
   {
-    "id": "rss-34-63975b2fbf23",
-    "category": "economy",
-    "importance": 6,
-    "sourcesCount": 1,
-    "titleZh": "European leaders address war, economic challenges in New Year messages",
-    "titleEn": "European leaders address war, economic challenges in New Year messages",
-    "summaryZh": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-    "summaryEn": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
-    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
-    "tags": [
-      "经济财经"
-    ],
-    "sources": [
-      "Al Jazeera"
-    ],
-    "sourceUrls": [
-      "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss"
-    ]
-  },
-  {
-    "id": "rss-35-32b2aa975a82",
+    "id": "rss-34-d5149438be82",
     "category": "security",
     "importance": 6,
     "sourcesCount": 1,
-    "titleZh": "Betting on the Cuba strike: What we know",
-    "titleEn": "Betting on the Cuba strike: What we know",
-    "summaryZh": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-    "summaryEn": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+    "titleZh": "California hit by flash floods on New Year’s Day",
+    "titleEn": "California hit by flash floods on New Year’s Day",
+    "summaryZh": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+    "summaryEn": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
     "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
     "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
     "tags": [
@@ -731,7 +710,28 @@
       "Al Jazeera"
     ],
     "sourceUrls": [
-      "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss"
+      "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss"
+    ]
+  },
+  {
+    "id": "rss-35-056aea1532aa",
+    "category": "security",
+    "importance": 6,
+    "sourcesCount": 1,
+    "titleZh": "Uganda’s Mount Elgon families fight to keep their land",
+    "titleEn": "Uganda’s Mount Elgon families fight to keep their land",
+    "summaryZh": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+    "summaryEn": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+    "detailZh": "来源：Al Jazeera。这是基于 RSS 摘要生成的待加工条目。接入大模型后，系统会进一步完成中文改写、事实核对、背景补充和多源合并。",
+    "detailEn": "Source: Al Jazeera. This is an RSS-based draft. After an LLM is configured, the pipeline will rewrite, fact-check, enrich and merge reports about the same event.",
+    "tags": [
+      "冲突与安全"
+    ],
+    "sources": [
+      "Al Jazeera"
+    ],
+    "sourceUrls": [
+      "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss"
     ]
   }
 ]
